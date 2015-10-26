@@ -2107,9 +2107,9 @@ This item can only be used once per bonus element.
 ##### Example
 
 The following example asks the user to select a Spell from the Health Category.
-```
-XML
-bonus>
+
+```XML
+<bonus>
 <selectspell category="Health" />
 </bonus>
 ```
@@ -2133,9 +2133,9 @@ This item can only be used once per bonus element.
 ##### Example
 
 The following example asks the user to select a Sprite.
-```
-XML
-bonus>
+
+```XML
+<bonus>
 <selectsprite />
 </bonus>
 ```
@@ -2159,8 +2159,9 @@ This item can only be used once per bonus element.
 ##### Example
 
 The following example asks the user to enter a value.
+
 ```XML
-bonus>
+<bonus>
 <selecttext />
 </bonus>
 ```
@@ -2186,7 +2187,7 @@ This item can only be used once per bonus element.
 The following example asks the user to select a Weapon.
 
 ```XML
-bonus>
+<bonus>
 <selectweapon />
 </bonus>
 ```
@@ -2913,7 +2914,7 @@ None.
 
 The following example adjusts the Damage a character does with Clubs by 1. 
 
-```
+```XML
 <bonus>
 <weaponcategorydv>
 <name>Clubs</name>
