@@ -2,7 +2,7 @@ A significant amount of Chummer's power comes from the Improvement Manager. The 
 
 Multiple bonuses can be specified in a single `<bonus>` node. For example, to improve a character's Impact Armor by 2 and their Infiltration Skill by 1, the following code would be used. 
 
-```
+```XML
 <bonus>
   <armor>2</armor>
     <specificskill>
