@@ -1958,6 +1958,32 @@ The following example asks the user to select a Paragon then applies its bonuses
 </bonus>
 ```
 
+### selectpower
+
+Asks the user to select a power.
+
+##### Attributes
+
+**limittopowers** Limit the list of powers to only the ones specified.
+
+##### Elements
+
+None.
+
+##### Limitations
+
+This item can only be used once per bonus element.
+
+##### Example
+
+The following example asks the user to select a power.
+
+```XML
+<bonus>
+<selectpower limittopowers="Critical Strike,Adept Spell" />
+</bonus>
+```
+
 ### selectrestricted
 
 Prompts the user to either select a Restricted item from their current list of equipment or enter a text value. The value entered is displayed next to the item that created the Improvement in parenthesis. This is used by Fake License where characters need to identify what the license if for; either a piece of gear they're carrying or for any other need.
