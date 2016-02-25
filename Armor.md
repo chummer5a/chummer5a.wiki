@@ -1,124 +1,125 @@
 armor.xml (and custom_armor.xml, see [Custom-Data-Files-sr5|Custom Data Files]) contains all of the information for Armor and Armor Modifications.
+`
+##Structure
+    <chummer>
+      <categories>
+        <category />
+      </categories>
+      <armors>
+        <armor />
+      </armors>
+      <mods>
+        <mod />
+      </mods>
+    </chummer>
 
-==Structure==
-@@<chummer>
-   <categories>
+[categories](#categories) describe the different Categories of Armor.
+
+[armor](#armor) nodes describe the individual pieces of Armor.
+
+[mod](#mod) nodes describe the individual pieces of Armor Modification.
+
+##categories
+    <categories>  
+      <category />  
+    </categories>
+
+**category** (required): the name of the Armor Category. This list populates the Category list found in the Select Armor window. Categories are used to group Armor into groups such as ''Armor'', ''Clothing'', and ''Military Grade Armor''.
+
+##armor
+    <armor>
+      <id />
+      <name />
       <category />
-   </categories>
-   <armors>
-      <armor />
-   </armors>
-   <mods>
-      <mod />
-   </mods>
-</chummer>@@
+      <addoncategory />
+      <armorvalue />
+      <armorcapacity />
+      <rating />
+      <avail />
+      <cost />
+      <bonus />
+      <addmodcategory />
+      <mods />
+      <gears />
+      <source />
+      <page />
+    </armor>
 
-[#categories|'''categories'''] describe the different Categories of Armor.
+**id** (required): a unique identifier (GUID) for the Armor.
 
-[#armor|'''armor'''] nodes describe the individual pieces of Armor.
+**name** (required): the name of the piece of Armor.
 
-[#mod|'''mod'''] nodes describe the individual pieces of Armor Modification.
+**category** (required): the Category that this Armor belongs to. This must match one of the Categories defined in the [#categories|**categories** Node].
 
-===[anchor|#categories]categories Node===
-@@<categories>
-   <category />
-</categories>@@
+**addoncategory** (optional): additional Gear categories that can be added to the Armor as plugins. This must match one of the Categories defined in [gear-xml-sr5|gear.xml].
 
-'''category''' (required): the name of the Armor Category. This list populates the Category list found in the Select Armor window. Categories are used to group Armor into groups such as ''Armor'', ''Clothing'', and ''Military Grade Armor''.
+**armorvalue** (required): the Armor's Armor Rating.
 
-===[anchor|#armor]armor Node===
-@@<armor>
-   <id />
-   <name />
-   <category />
-   <addoncategory />
-   <armorvalue />
-   <armorcapacity />
-   <avail />
-   <cost />
-   <bonus />
-   <addmodcategory />
-   <mods />
-   <gears />
-   <source />
-   <page />
-</armor>@@
+**armorcapacity** (required): the Armor's Capacity.
 
-'''id''' (required): a unique identifier (GUID) for the Armor.
+**avail** (required): the Armor's Availability.
 
-'''name''' (required): the name of the piece of Armor.
+**cost** (required): the Armor's Cost in Nuyen. May contain a variable value such as `Variable(20-100)` or `Variable(10000+)` to give the item a variable cost.
 
-'''category''' (required): the Category that this Armor belongs to. This must match one of the Categories defined in the [#categories|'''categories''' Node].
+**bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the `Rating` keyword if Ratings are enabled. See [Improvement-System|Improvement Manager] for more information.
 
-'''addoncategory''' (optional): additional Gear categories that can be added to the Armor as plugins. This must match one of the Categories defined in [gear-xml-sr5|gear.xml].
+**addmodcategory** (optional): when present, Armor Modifications in this special Category will be added to the list of available Armor Modifications. This is used when certain Armor Modifications is specific to certain pieces of Armor. See [#mod|**mod** Node] for more information.
 
-'''armorvalue''' (required): the Armor's Armor Rating.
+**mods** (optional): lists the Armor Modifications that come pre-installed with the Armor. See [#mods|**mods** Node] for more information.
 
-'''armorcapacity''' (required): the Armor's Capacity.
+**gears** (optional): used to define Gear that comes pre-installed with the Armor. See [#gears|**gears** Node] for more information.
 
-'''avail''' (required): the Armor's Availability.
+**source** (required): the code for the Sourcebook that this entry comes from. See [books-xml-sr5|books.xml].
 
-'''cost''' (required): the Armor's Cost in Nuyen. May contain a variable value such as {{Variable(20-100)}} or {{Variable(10000+)}} to give the item a variable cost.
+**page** (required): the page number this item can be found on in the Sourcebook.
 
-'''bonus''' (optional): a bonus node that describes any bonuses this entry grants. Values may contain the {{Rating}} keyword if Ratings are enabled. See [Improvement-System|Improvement Manager] for more information.
+##mods
+    <mods>
+      <name />
+    </mods>
 
-'''addmodcategory''' (optional): when present, Armor Modifications in this special Category will be added to the list of available Armor Modifications. This is used when certain Armor Modifications is specific to certain pieces of Armor. See [#mod|'''mod''' Node] for more information.
+**name** (required): specifies an Armor Modification that comes pre-installed with the Armor. This node may appear multiple times. The value entered here must match the name of an Armor Modification. See [#mod|mod Node] for more information. This node may also have the ''rating'' attribute which specifies the Rating of the Armor Modification installed. (`<name rating="4">My Armor Mod</name>`)
 
-'''mods''' (optional): lists the Armor Modifications that come pre-installed with the Armor. See [#mods|'''mods''' Node] for more information.
+##gears
+    <gears>
+      <usegear />
+    </gears>
 
-'''gears''' (optional): used to define Gear that comes pre-installed with the Armor. See [#gears|'''gears''' Node] for more information.
+**usegear** (required): used to directly reference an existing Gear item as being a part of this Armor. This node may appear multiple times. Attribute ''rating'' may be provided to specify the Gear's Rating. Attribute ''select'' may be provided to select a particular value.
 
-'''source''' (required): the code for the Sourcebook that this entry comes from. See [books-xml-sr5|books.xml].
+##mod
+    <mod>
+      <name />
+      <category />
+      <armorvalue />
+      <maxrating />
+      <armorcapacity />
+      <avail />
+      <addweapon />
+      <cost />
+      <bonus />
+      <source />
+      <page />
+    </mod>
 
-'''page''' (required): the page number this item can be found on in the Sourcebook.
+**name** (required): the name of the Armor Modification.
 
-===[anchor|#mods]mods Node===
-@@<mods>
-   <name />
-</mods>@@
+**category** (required): the Category that this Armor Modification belongs to. This should be set to ''General'' if the Armor Modification can be added to any piece of Armor. If this Armor Modification is exclusive one or more particular pieces of Armor, category can be set to a value of your choosing, such as ''Bunker Gear Helmet''. This category can then be used by addmocategory in the [#armor|**armor** Node].
 
-'''name''' (required): specifies an Armor Modification that comes pre-installed with the Armor. This node may appear multiple times. The value entered here must match the name of an Armor Modification. See [#mod|mod Node] for more information. This node may also have the ''rating'' attribute which specifies the Rating of the Armor Modification installed. ({{<esc><name rating="4">My Armor Mod</name></esc>}})
+**armorvalue** (required): the Armor Modification's Armor Rating. This value is added to the base Armor's Rating.
 
-===[anchor|#gears]gears Node===
-@@<gears>
-   <usegear />
-</gears>@@
+**maxrating** (required): the maximum Rating for this Armor Modification.
 
-'''usegear''' (required): used to directly reference an existing Gear item as being a part of this Armor. This node may appear multiple times. Attribute ''rating'' may be provided to specify the Gear's Rating. Attribute ''select'' may be provided to select a particular value.
+**armorcapacity** (required): the Capacity this Armor Modification consumes. Pieces that consume Capacity should be enclosed in square brackets, identical to the style found in the Shadowrun 4 sourcebook. This Capacity amount only applies to Armor Suits as standard Armor instead uses the item's Rating to determine the Capacity consumed (see Maximum Armor Modifications and Armor Suit Capacity found on AR 44).
 
-===[anchor|#mod]mod Node===
-@@<mod>
-   <name />
-   <category />
-   <armorvalue />
-   <maxrating />
-   <armorcapacity />
-   <avail />
-   <addweapon />
-   <cost />
-   <bonus />
-   <source />
-   <page />
-</mod>@@
+**avail** (required): the Armor Modification's Availability. avail can start with ''+'' to indicate that it increases the base Armor's Availability instead. avail starting with ''+'' can also include R or F to change its Availability. For example {{+3R}} would add 3 to the parent item's Availability and make it Restricted if it was not already. This will not downgrade an item from Forbidden to Restricted - this highest restriction is always kept.
 
-'''name''' (required): the name of the Armor Modification.
+**addweapon** (optional): when this piece of Cyberware is added, Chummer looks for a Weapon in [weapons-xml-sr5|weapons.xml] and adds it to the character. The value must match the name of a Weapon exactly. This is used to add Cyberweapons to a character through an Armor Modification.
 
-'''category''' (required): the Category that this Armor Modification belongs to. This should be set to ''General'' if the Armor Modification can be added to any piece of Armor. If this Armor Modification is exclusive one or more particular pieces of Armor, category can be set to a value of your choosing, such as ''Bunker Gear Helmet''. This category can then be used by addmocategory in the [#armor|'''armor''' Node].
+**cost** (required): the Armor Modification's Cost in Nuyen. This value is added to the base Armor's Cost. May contain the {{Rating}} keyword.
 
-'''armorvalue''' (required): the Armor Modification's Armor Rating. This value is added to the base Armor's Rating.
+**bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the {{Rating}} keyword if Ratings are enabled. See [Improvement-System|Improvement Manager] for more information.
 
-'''maxrating''' (required): the maximum Rating for this Armor Modification.
+**source** (required): the code for the Sourcebook that this entry comes from. See [books-xml-sr5|books.xml].
 
-'''armorcapacity''' (required): the Capacity this Armor Modification consumes. Pieces that consume Capacity should be enclosed in square brackets, identical to the style found in the Shadowrun 4 sourcebook. This Capacity amount only applies to Armor Suits as standard Armor instead uses the item's Rating to determine the Capacity consumed (see Maximum Armor Modifications and Armor Suit Capacity found on AR 44).
-
-'''avail''' (required): the Armor Modification's Availability. avail can start with ''+'' to indicate that it increases the base Armor's Availability instead. avail starting with ''+'' can also include R or F to change its Availability. For example {{+3R}} would add 3 to the parent item's Availability and make it Restricted if it was not already. This will not downgrade an item from Forbidden to Restricted - this highest restriction is always kept.
-
-'''addweapon''' (optional): when this piece of Cyberware is added, Chummer looks for a Weapon in [weapons-xml-sr5|weapons.xml] and adds it to the character. The value must match the name of a Weapon exactly. This is used to add Cyberweapons to a character through an Armor Modification.
-
-'''cost''' (required): the Armor Modification's Cost in Nuyen. This value is added to the base Armor's Cost. May contain the {{Rating}} keyword.
-
-'''bonus''' (optional): a bonus node that describes any bonuses this entry grants. Values may contain the {{Rating}} keyword if Ratings are enabled. See [Improvement-System|Improvement Manager] for more information.
-
-'''source''' (required): the code for the Sourcebook that this entry comes from. See [books-xml-sr5|books.xml].
-
-'''page''' (required): the page number this item can be found on in the Sourcebook.
+**page** (required): the page number this item can be found on in the Sourcebook.
