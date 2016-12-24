@@ -11,17 +11,17 @@ The easiest way to start a new Custom Data File is to copy the existing base Dat
 Make sure your Custom Data File is 100% valid and properly formatted before attempting to use it with Chummer. Invalid/improperly formatted files that cannot be read will cause Chummer to crash.
 
 # Example
-`<cyberwares>
-	<cyberware>
-		<id>GUID-GOES-HERE</id> <!--- IMPORTANT: You absolutely MUST include a new GUID with a new item, or copy the current item if making an existing item.
-		<name>Custom Cyberware Item</name>
-		<category>Bodyware</category>
-		<rating>0</rating>
-		<ess>1</ess>
-		<capacity>0</capacity>
-		<avail>0</avail>
-		<cost>0</cost>
-		<source>SR5</source>
-		<page>0</page>
-	</cyberware>
-</cyberwares>`
+	<cyberwares>
+		<cyberware>
+			<id>GUID-GOES-HERE</id> <!--- IMPORTANT: You absolutely MUST include a new GUID with a new item, or copy the current item if making an existing item.
+			<name>Custom Cyberware Item</name>
+			<category>Bodyware</category>
+			<rating>0</rating>
+			<ess>1</ess>
+			<capacity>0</capacity>
+			<avail>0</avail>
+			<cost>0</cost>
+			<source>SR5</source>
+			<page>0</page>
+		</cyberware>
+	</cyberwares>
