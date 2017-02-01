@@ -1,4 +1,4 @@
-bioware.xml (and custom_bioware.xml, see [Custom Data Files](Custom%20Data%20Files.ashx "Custom Data Files")) contains all of the information for Bioware.
+bioware.xml (and custom_bioware.xml, see [Custom Data Files](Custom%20Data%20Files "Custom Data Files")) contains all of the information for Bioware.
 
 # Structure
 
