@@ -18,7 +18,7 @@ bioware.xml (and custom_bioware.xml, see [Custom Data Files](Custom%20Data%20Fil
 
 **avail** (required): the Availability adjustment for the Grade. Negative numbers bring the item's Grade closer to 0.
 
-**source** (required): the code for the Sourcebook that this entry comes from. See [books.xml](books-xml.ashx "books.xml").
+**source** (required): the code for the Sourcebook that this entry comes from. See [books.xml](Books "books.xml").
 
 ## <a id="categories"></a>categories Node
 
@@ -40,7 +40,7 @@ bioware.xml (and custom_bioware.xml, see [Custom Data Files](Custom%20Data%20Fil
 
 **avail**: the Availability for this piece of Bioware. May contain the `Rating` keyword if Ratings are enabled. May contain mathematical formula such as `(Rating * 3)F`. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
 
-**addweapon** (optional): when this piece of Bioware is added, Chummer looks for a Weapon in [weapons.xml](weapons-xml.ashx "weapons.xml") and adds it to the character. The value must match the name of a Weapon exactly. This is used to add Bioware-based Weapons such as Quills to a character.
+**addweapon** (optional): when this piece of Bioware is added, Chummer looks for a Weapon in [weapons.xml](Weapons "weapons.xml") and adds it to the character. The value must match the name of a Weapon exactly. This is used to add Bioware-based Weapons such as Quills to a character.
 
 **cost**: the Cost for this piece of Bioware. May contain the `Rating` keyword if Ratings are enabled. May contain mathematical formula such as `Rating * 3000`. May contain a variable value such as `Variable(20-100)` or `Variable(10000+)` to give the item a variable cost if it does not use Ratings. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
 
