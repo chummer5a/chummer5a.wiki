@@ -44,11 +44,11 @@ bioware.xml (and custom_bioware.xml, see [Custom Data Files](Custom%20Data%20Fil
 
 **cost**: the Cost for this piece of Bioware. May contain the `Rating` keyword if Ratings are enabled. May contain mathematical formula such as `Rating * 3000`. May contain a variable value such as `Variable(20-100)` or `Variable(10000+)` to give the item a variable cost if it does not use Ratings. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
 
-**bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the `Rating` keyword if Ratings are enabled. See [Improvement Manager](Improvement-System.ashx "Improvement Manager") for more information.
+**bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the `Rating` keyword if Ratings are enabled. See [Improvement Manager](Improvement-Manager "Improvement Manager") for more information.
 
 **forcegrade** (optional): forces the Bioware to be added using the Grade specified. This must match one of the Grades specified in the [**grades** Node](#grade "grades Node").
 
-**source** (required): the code for the Sourcebook that this entry comes from. See [books.xml](books-xml.ashx "books.xml").
+**source** (required): the code for the Sourcebook that this entry comes from. See [books.xml](Books "books.xml").
 
 **page** (required): the page number this item can be found on in the Sourcebook.
 
