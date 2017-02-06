@@ -1,6 +1,6 @@
 Welcome to the chummer5a wiki! Anyone can edit this!
 #Installation
-Head over to the [releases] page and download the latest release. Unzip to a folder and run Chummer5.exe.
+Head over to the [releases](https://github.com/chummer5a/chummer5a/releases) page and download the latest release. Unzip to a folder and run Chummer5.exe.
 
 #Linux support
 ##Using Mono
