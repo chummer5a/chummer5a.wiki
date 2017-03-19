@@ -266,7 +266,7 @@ metatypes.xml (and custom_metatypes.xml, see [Custom Data Files](Custom Data Fil
        <group />
        <knowledge />
     </skills>
-**skill** (optional): the name of an Active Skill that the Metatype will automatically have Ratings in. May contain the _rating_ attribute which sets the Rating for the Active Skill. May contain the _spec_ attribute which set's the Active Skill's Specialization. May contain the _select_ attribute to set an Exotic Active Skill's focus.
+**skill** (optional): the name of an Active Skill that the Metatype will automatically have Ratings in. May contain the _rating_ attribute which sets the Rating for the Active Skill. May contain the _spec_ attribute which sets the Active Skill's Specialization. May contain the _select_ attribute to set an Exotic Active Skill's focus.
 
 **group** (optional): the name of a Skill Group that the Metatype will automatically have Ratings in. May contain the _rating_ attribute which sets the Rating for the Skill Group.
 
