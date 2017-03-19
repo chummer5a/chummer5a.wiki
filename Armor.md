@@ -1,6 +1,6 @@
 armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chummer5a/chummer5a/wiki/Custom-Data-Files)) contains all of the information for Armor and Armor Modifications.
 `
-##Structure
+## Structure
     <chummer>
       <categories>
         <category />
@@ -19,14 +19,14 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 [mod](#mod) nodes describe the individual pieces of Armor Modification.
 
-##categories
+## categories
     <categories>  
       <category />  
     </categories>
 
 **category** (required): the name of the Armor Category. This list populates the Category list found in the Select Armor window. Categories are used to group Armor into groups such as ''Armor'', ''Clothing'', and ''Military Grade Armor''.
 
-##armor
+## armor
     <armor>
       <id />
       <name />
@@ -73,21 +73,21 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **page** (required): the page number this item can be found on in the Sourcebook.
 
-##mods
+## mods
     <mods>
       <name />
     </mods>
 
 **name** (required): specifies an Armor Modification that comes pre-installed with the Armor. This node may appear multiple times. The value entered here must match the name of an Armor Modification. See [#mod|mod Node] for more information. This node may also have the ''rating'' attribute which specifies the Rating of the Armor Modification installed. (`<name rating="4">My Armor Mod</name>`)
 
-##gears
+## gears
     <gears>
       <usegear />
     </gears>
 
 **usegear** (required): used to directly reference an existing Gear item as being a part of this Armor. This node may appear multiple times. Attribute ''rating'' may be provided to specify the Gear's Rating. Attribute ''select'' may be provided to select a particular value.
 
-##mod
+## mod
     <mod>
       <name />
       <category />
