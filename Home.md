@@ -15,8 +15,6 @@ Head over to the [releases](https://github.com/chummer5a/chummer5a/releases) pag
 ```
 $ export WINEARCH="win32"
 $ wineboot -u
-$ winetricks dotnet40
 $ winetricks dotnet45
-$ winetricks dotnet451
 ```
 3. Start chummer using wine with `wine Chummer5.exe`.
