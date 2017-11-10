@@ -40,6 +40,8 @@ Character sheets in Chummer5a are CSS- and Javascript-enriched HTML files built 
 
 All of Chummer5a's character sheet files are stored in the `[repository]\Chummer\sheets` directory as .xsl and xslt files. The character sheets themselves are .xsl files, but they rely on whatever .xslt files are imported at the beginning of the file, and those .xslt files can import additional .xslt files. The core template section in control of building the bulk of the character sheet's HTML is always wrapped within `<xsl:template match="/characters/character">`.
 
+The character sheet preview window in Chummer5a is currently a WinForms webBrowser object, meaning it uses the version of Internet Explorer that is installed on the current user's system as its HTML renderer. The Save to PDF option uses the `wkhtmltopdf.exe` tool, which uses a version of WebKit as its HTML renderer.
+
 If you want a complete list of all the variables printed with a character, please consult the `Character::PrintToStream()` method within `[repository]\Chummer\Classes\clsCharacter.cs`.
 
 # Correcting and Enhancing Existing Graphics
