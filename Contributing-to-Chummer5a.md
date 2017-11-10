@@ -29,7 +29,7 @@ All of Chummer5a's base data files are stored in the [repository]\Chummer\data d
 
 If you are adding new entries to a data file, not just changing existing entries, then you should make sure of two things:
 1. There are some XML nodes that must be specified for each data type. Exploring the .xsd XML schema file corresponding to a given data type should tell you what nodes are absolutely necessary (they will have the `minOccurs` attribute set to something other than 0). For the most part though, if you start with a copy of an existing entry and don't delete any nodes, you should be fine. While .xsd files can be out-of-date in certain cases, they can be relied upon 100% of the time if you are just checking which nodes are mandatory and which are optional.
-2. If the data type has an "id" node, then you must fill it with a GUID that is unique from all other entries. GUIDs can be automatically generated using programs that are tooled to generate them, e.g. Visual Studio, or using websites built for generating GUIDs, like [this one](https://guidgenerator.com/).
+2. If the data type has an `id` node, then you must fill it with a GUID that is unique from all other entries. GUIDs can be automatically generated using programs that are tooled to generate them, e.g. Visual Studio, or using websites built for generating GUIDs, like [this one](https://guidgenerator.com/).
 
 # Correcting Character Sheets
 
@@ -59,7 +59,7 @@ Additional Tools Required:
 
 Localizations in Chummer5a are split into two components: translations for the program itself and translations for character sheets.
 
-Translations for the program itself are controlled by .xml files within [repository]\Chummer\lang. Changing the data there follows similar rules as adding or correcting base data content. However, you may also use a tool included in the Chummer5a download called "Translator.exe" to as another way to modify translations for the main program.
+Translations for the program itself are controlled by .xml files within [repository]\Chummer\lang. Changing the data there follows similar rules as adding or correcting base data content. However, you may also use a tool included in the Chummer5a download called "Translator.exe" as another way to modify translations for the main program.
 
 Translations for the character sheets are split between .xsl/.xslt files located in [repository]\Chummer\sheets\[language] and the [repository]\Chummer\data\sheets.xml file. The former controls localized content within the character sheets themselves, while the latter dictates the character sheet names and filenames that show up within the main Chummer5a program. Modifying the former follows the same rules as correcting character sheets, while modifying the latter follows the same rules as adding or correcting base data content.
 
@@ -83,6 +83,6 @@ Additional Tools Required:
 
 If you wish to add new files to Chummer5a, whether they be new data files, new localizations, new character sheets, new graphical assets, or new C# files, you will need to also add references to those files in Chummer5a's Visual Studio project file and make sure they are copied when the Chummer5a project is built.
 
-You may do this graphically by opening up the [repository]\Chummer.sln file within Visual Studio. Right-click on the Chummer project or a folder therein within the Solution Explorer, and use the Add > Existing Item and Add > New Folder options within the right-click menu to populate the project with entries for your new files. Finally, select each newly added file, view their Properties, and select "Copy always" or "Copy if newer" as the value for the "Copy to Output Directory" property.
+You may do this graphically by opening up the [repository]\Chummer.sln file within Visual Studio. Right-click on the Chummer project or a folder therein within the Solution Explorer, and use the Add > Existing Item and Add > New Folder options within the right-click menu to populate the project with entries for your new files. Finally, select each newly added file, view their Properties, and select `Copy always` or `Copy if newer` as the value for the `Copy to Output Directory` property.
 
 Alternatively, you may directly modify the [repository]\Chummer\Chummer.csproj file with a text editor and add `<Content>` entries for your new files to the appropriate `<ItemGroup>` and with the appropriate `<CopyToOutputDirectory>` child element.
