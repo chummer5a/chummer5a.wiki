@@ -2,7 +2,7 @@
 
 Even if you do not have the time and/or skills to contribute to Chummer5a in any other way, you can always help out by reporting bugs and crashes. After all, we cannot fix a bug that we do not know about.
 
-You can submit bugs and crashes to [Chummer5a's GitHub issues page](https://github.com/chummer5a/chummer5a/issues), which can also be quickly visited from within the Chummer5a program through Help > Issue Tracker. To make sure bugs and crashes are fixed quickly, here are additional steps you can take:
+You can submit bugs and crashes to [Chummer5a's GitHub issues page](https://github.com/chummer5a/chummer5a/issues), which can also be quickly visited from within the Chummer5a program through `Help > Issue Tracker`. To make sure bugs and crashes are fixed quickly, here are additional steps you can take:
 
 * Make sure that you are using the latest version of Chummer5a, either on [the stable branch](https://github.com/chummer5a/chummer5a/releases/latest) or [the nightly branch](https://github.com/chummer5a/chummer5a/releases). It's possible that the bug/crash you encountered has already been fixed, you just haven't been using the fixed version of the program.
 * If you encounter the bug/crash in the latest stable version of Chummer5a, make sure that it is still present when using [the latest nightly version](https://github.com/chummer5a/chummer5a/releases). It's possible that the bug/crash you encountered has already been fixed, but the fix has not been pushed to a stable release.
@@ -74,7 +74,7 @@ The bulk of Chummer5a is written in C# using libraries included in .NET v4.5 and
 
 The codebase for Chummer5a has grown rather large over the decades of development time that have gone into it and its 4e predecessor, so your best bet to familiarize yourself with its code is just to spend a lot of time reading it and jumping around between references and function calls. If you do make changes to Chummer5a's C# code, try to use the same form of Hungarian notation that is mostly present in the rest of the codebase, and try to maintain good programming practices. Try to write code that is as legible and easily understandable as possible, because you aren't going to be the only one having to deal with and possibly fix bugs in it.
 
-Do not forget to run all T4 macros before compiling Chummer5a. If using Visual Studio, this can be done through the Build > Transform All T4 Templates. Currently, there are two T4 templates within Chummer5a: the first creates a .cs file that references all contributors to the Chummer5a repository, and the second creates a .cs file containing a dictionary to all the methods in [repository]\Chummer\Classes\AddImprovementCollection.cs for use when processing `<bonus>` tags in data content.
+Do not forget to run all T4 macros before compiling Chummer5a. If using Visual Studio, this can be done through the `Build > Transform All T4 Templates`. Currently, there are two T4 templates within Chummer5a: the first creates a .cs file that references all contributors to the Chummer5a repository, and the second creates a .cs file containing a dictionary to all the methods in [repository]\Chummer\Classes\AddImprovementCollection.cs for use when processing `<bonus>` tags in data content.
 
 # Adding New Files
 
@@ -83,6 +83,6 @@ Additional Tools Required:
 
 If you wish to add new files to Chummer5a, whether they be new data files, new localizations, new character sheets, new graphical assets, or new C# files, you will need to also add references to those files in Chummer5a's Visual Studio project file and make sure they are copied when the Chummer5a project is built.
 
-You may do this graphically by opening up the [repository]\Chummer.sln file within Visual Studio. Right-click on the Chummer project or a folder therein within the Solution Explorer, and use the Add > Existing Item and Add > New Folder options within the right-click menu to populate the project with entries for your new files. Finally, select each newly added file, view their Properties, and select `Copy always` or `Copy if newer` as the value for the `Copy to Output Directory` property.
+You may do this graphically by opening up the [repository]\Chummer.sln file within Visual Studio. Right-click on the Chummer project or a folder therein within the Solution Explorer, and use the `Add > Existing Item` and `Add > New Folder` options within the right-click menu to populate the project with entries for your new files. Finally, select each newly added file, view their Properties, and select `Copy always` or `Copy if newer` as the value for the `Copy to Output Directory` property.
 
 Alternatively, you may directly modify the [repository]\Chummer\Chummer.csproj file with a text editor and add `<Content>` entries for your new files to the appropriate `<ItemGroup>` and with the appropriate `<CopyToOutputDirectory>` child element.
