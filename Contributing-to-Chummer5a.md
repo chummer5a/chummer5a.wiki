@@ -74,7 +74,7 @@ The bulk of Chummer5a is written in C# using libraries included in .NET v4.5 and
 
 The codebase for Chummer5a has grown rather large over the decades of development time that have gone into it and its 4e predecessor, so your best bet to familiarize yourself with its code is just to spend a lot of time reading it and jumping around between references and function calls. If you do make changes to Chummer5a's C# code, try to use the same form of Hungarian notation that is mostly present in the rest of the codebase, and try to maintain good programming practices. Try to write code that is as legible and easily understandable as possible, because you aren't going to be the only one having to deal with and possibly fix bugs in it.
 
-Do not forget to run all T4 macros before compiling Chummer5a. If using Visual Studio, this can be done through the `Build > Transform All T4 Templates`. Currently, there are two T4 templates within Chummer5a: the first creates a .cs file that references all contributors to the Chummer5a repository, and the second creates a .cs file containing a dictionary to all the methods in `[repository]\Chummer\Classes\AddImprovementCollection.cs` for use when processing `<bonus>` tags in data content.
+Do not forget to run all T4 macros before compiling Chummer5a. If using Visual Studio, this can be done through the `Build > Transform All T4 Templates` option. Currently, there are two T4 templates within Chummer5a: the first creates a .cs file that references all contributors to the Chummer5a repository, and the second creates a .cs file containing a dictionary to all the methods in `[repository]\Chummer\Classes\AddImprovementCollection.cs` for use when processing `<bonus>` tags in data content.
 
 # Adding New Files
 
