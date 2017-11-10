@@ -29,7 +29,7 @@ All of Chummer5a's base data files are stored in the `[repository]\Chummer\data`
 
 If you are adding new entries to a data file, not just changing existing entries, then you should make sure of two things:
 1. There are some XML nodes that must be specified for each data type. Exploring the .xsd XML schema file corresponding to a given data type should tell you what nodes are absolutely necessary (they will have the `minOccurs` attribute set to something other than `0`); .xsd files can usually be opened and explored with the same text editor used to modify .xml files. For the most part though, if you start with a copy of an existing entry and don't delete any nodes, you should be fine. While .xsd files can be out-of-date in certain cases, they can be relied upon 100% of the time if you are just checking which nodes are mandatory and which are optional.
-2. If the data type has an `id` node, then you must fill it with a GUID that is unique from all other entries. GUIDs can be automatically generated using programs that are tooled to generate them, e.g. Visual Studio, or using websites built for generating GUIDs, like [this one](https://guidgenerator.com/).
+2. If the data type has an `id` node, then you must fill it with a GUID that is unique from all other entries'. GUIDs can be automatically generated using programs that are tooled to generate them, e.g. Visual Studio, or using websites built for generating GUIDs, like [this one](https://guidgenerator.com/).
 
 # Correcting Character Sheets
 
