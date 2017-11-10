@@ -83,8 +83,10 @@ Do not forget to run all T4 macros before compiling Chummer5a. If using Visual S
 Additional Tools Required:
 * A tool that can edit .csproj files. A bare-bones text editor like Notepad can do the trick, as can something richer like [Notepad++](https://notepad-plus-plus.org/), but it is highly recommended that you use some version of Visual Studio instead. [The latest version of Visual Studio Community](https://www.visualstudio.com/vs/community/) can be always be downloaded for free and used on a Windows-based system, but if you have licenses for Visual Studio Professional and/or Enterprise, those will work as well.
 
-If you wish to add new files to Chummer5a, whether they be new data files, new localizations, new character sheets, new graphical assets, or new C# files, you will need to also add references to those files in Chummer5a's Visual Studio project file and make sure they are copied when the Chummer5a project is built.
+If you wish to add new files to Chummer5a, whether they be new data files, new localizations, new character sheets, or new graphical assets, you will need to also add references to those files in Chummer5a's Visual Studio project file and make sure they are copied when the Chummer5a project is built.
 
 You may do this graphically by opening up the `[repository]\Chummer.sln` file within Visual Studio. Right-click on the Chummer project or a folder therein within the Solution Explorer, and use the `Add > Existing Item` and `Add > New Folder` options within the right-click menu to populate the project with entries for your new files. Finally, select each newly added file, view their Properties, and select `Copy always` or `Copy if newer` as the value for the `Copy to Output Directory` property.
 
 Alternatively, you may directly modify the `[repository]\Chummer\Chummer.csproj` file with a text editor and add `<Content>` entries for your new files to the appropriate `<ItemGroup>` and with the appropriate `<CopyToOutputDirectory>` child element.
+
+You will need to follow similar steps for new .cs files, but those files should be set as source code to compile with the build, rather than simply copy over as content.
