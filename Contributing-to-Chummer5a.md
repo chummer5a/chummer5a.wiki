@@ -10,13 +10,15 @@ You can submit bugs and crashes to [Chummer5a's GitHub issues page](https://gith
 * If you only encounter the bug/crash with a particular character file, make sure you upload the character's .chum5 save.
 * If your operating system's language is not US English, please make note of this. Some bugs/crashes are related to mishandling of number separators (thousands separators, decimal symbol), so this information could help clue us in.
 
-# Getting Started: Git and Pull Requests
+# Getting Started: Git, Pull Requests, and EditorConfig
 
 If you wish to contribute to Chummer5a beyond just submitting issues for bugs and crashes, you will need to use Git. Git is how all projects on GitHub, including Chummer5a, manage and synchronize changes between multiple contributors.
 
 If you are not already familiar with Git, GitHub has [a user-friendly tool for interacting with GitHub projects](https://desktop.github.com/), paired with [a decent guide to get you started with it](https://help.github.com/desktop/guides/). You can also find all kinds of tutorials online if you're still having trouble using GitHub Desktop.
 
 In most cases, you will not have permission to directly push changes to the main Chummer5a repository. What you can do though is create your own, personal copy of the main Chummer5a repository (called a "branch" or a "fork"), make changes to that copy, and when you're done, submit your changes in a large package called a [Pull Request](https://help.github.com/articles/about-pull-requests/). Maintainers of the main Chummer5a repository will then be able to see all your changes in the Pull Request, and after some review, will most likely merge them into the main repository. Once that happens, your changes will show up for everyone working with Chummer5a's code, and your name will automatically start showing up in the list of Chummer5a contributors.
+
+Chummer5a uses an [EditorConfig](http://editorconfig.org/) file to maintain text standards of its filetypes. It is recommended that whatever editor you use to modify Chummer5a files, you install support for EditorConfig if it is not already present. If you cannot do this, then try to actively follow the standards set in the `[repository]\.editorconfig` file: use utf-8 encoding, use 2 spaces for indents in .xml, .xsl, .xsd, and .xslt files and 4 spaces for indents in all other files, do not insert spaces at the end of lines, insert a new line at the end of each file, and use Windows-style line endings (CR LF) instead of Linux-style (LF) or Macintosh-style (CR).
 
 # Adding and Correcting Base Data Content
 
