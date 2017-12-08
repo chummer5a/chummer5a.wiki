@@ -67,7 +67,7 @@ Translations for the program itself are controlled by .xml files within `[reposi
 
 Translations for the character sheets are split between .xsl/.xslt files located in `[repository]\Chummer\sheets\[language]` and the `[repository]\Chummer\data\sheets.xml` file. The former controls localized content within the character sheets themselves, while the latter dictates the character sheet names and filenames that show up within the main Chummer5a program. Modifying the former follows the same rules as correcting character sheets, while modifying the latter follows the same rules as adding or correcting base data content.
 
-Note that adding new character sheets to sheets.xml is not enough to actually add new character sheets. See the instructions for adding new files to see what extra steps need to be taken for new sheets to show up in the Chummer5a download.
+Note that adding new character sheets to sheets.xml is not enough to actually add new character sheets for others to download. See the instructions for adding new files to see what extra steps need to be taken for new sheets to show up in the Chummer5a download.
 
 # Correcting Chummer5a Code
 
