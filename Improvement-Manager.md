@@ -1712,7 +1712,7 @@ Adjust the cost of spells purchased with karma by the selected amount.
 
 ##### Attributes
 
-Type. If present, restricts the types of spells that are discounted. Currently permitted entries are Rituals, Enchantments, Preparations and Spells. 
+**type** If present, restricts the types of spells that are discounted. Currently permitted entries are Rituals, Enchantments, Preparations and Spells. 
 
 ##### Elements
 
