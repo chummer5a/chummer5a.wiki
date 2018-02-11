@@ -1706,6 +1706,32 @@ The following example improves a character's Movement Rate by 50%.
 </bonus>
 ```
 
+### newspellkarmacost
+
+Adjust the cost of spells purchased with karma by the selected amount. 
+
+##### Attributes
+
+Type. If present, restricts the types of spells that are discounted. Currently permitted entries are Rituals, Enchantments, Preparations and Spells. 
+
+##### Elements
+
+None.
+
+##### Limitations
+
+None.
+
+##### Example
+
+The following example reduces the cost for Rituals by 1. 
+
+```XML
+<bonus>
+<newspellkarmacost type="Rituals">-1</newspellkarmacost>
+</bonus>
+```
+
 ### notoriety
 
 Adjusts a character's Notoriety by the specified amount.
