@@ -18,7 +18,7 @@ Make sure your Custom Data File is 100% valid and properly formatted before atte
 use the Tools - Options - Optional Rules tab to enable the directory you made. If your data file does cause Chummer to crash you can edit your file and try again. As a last resort, to get chummer working again, you can edit the default.xml file to remove your directory from the list of customdirectorynames and then reload Chummer.
 
 # Example
-<chummer>
+  <chummer>
 	<cyberwares>
 		<cyberware>
 			<id>GUID-GOES-HERE</id> <!--- IMPORTANT: You
@@ -36,4 +36,4 @@ use the Tools - Options - Optional Rules tab to enable the directory you made. I
 			<page>0</page>
 		</cyberware>
 	</cyberwares>
-</chummer>
+  </chummer>
