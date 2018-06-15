@@ -93,10 +93,25 @@ I've been thinking about the status lines I'm putting in the entries as I start 
 | Official | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg492902#msg492902) | Priority Table Clarification (P. 65, Priority Table) | In the Magic or Resonance column for Technomancers, change the number and type of skills in each row as follows: Priority A: Change from _"two Rating 5 Resonance skills"_ to **"three Rating 5 skills from Resonance, Electronics, or Cracking skill groups"** Priority B: Change from *"two Rating 4 Resonance skills"* to **"three Rating 4 skills from Resonance, Electronics, or Cracking skill groups"** Priority C: Change from *none* to **"three Rating 2 skills from Resonance, Electronics, or Cracking skill groups"** |
 | Official | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg492905#msg492905) | Skill Entry Correction (P. 133, Free-Fall skill) | Add **"Rappelling"** to list of Specializations. |
 | Provisional | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg492910#msg492910) | Condition Monitor clarification (P. 52, Condition Monitors) | Add the following sentence to the end of the second paragraph: **"If either Condition Monitor is full, the character falls unconscious and may face other risks (Exceeding the Condition Monitor, page 170)."** |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | PLAYTESTING CREDITS (P. 7) | The following people should have been listed as playtesters, and we sincerely regret the omission: Jason Bertsche, Kyle Johntz Connor, Daniel Dunchack, Christian Hayes, Ken Horner, Thomas J. Howell, Richard Ingram, Ilya Medvedev |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
+| Official | [SR5Errata](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7) | | |
 | Cells below are left for future errata thread posts|  |  |  |
 | Official | [Forum Post]( ) | | |
 | Official | [Forum Post]( ) | | |
 
 
 
-"| Official | \[Forum Post]( ) | | |"
+"| Official | [Forum Post]( ) | | |"
