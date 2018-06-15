@@ -1,6 +1,6 @@
 Page Creation Notes: Deprecated wording is to be placed in _italics_. Updated wording is to be put in **bold**.  
 Errata thread master post: https://forums.shadowruntabletop.com/index.php?topic=24594.0
-
+Errata pdf's list on critical glitch: http://criticalglitch.com/?page_id=563
 
 ## Errata Document Links:
 
