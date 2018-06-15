@@ -1,4 +1,24 @@
 Page Creation Notes: Deprecated wording is to be placed in _italics_. Updated wording is to be put in **bold**.  
+
+Errata Document Links:
+
+[Shadowrun 5th Edition Core Rulebook](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7)  
+[SR5: Run & Gun](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/09/E-CAT27002E_RG-Errata.pdf?4713c7)  
+[SR5: Street Grimoire](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/09/E-CAT27003E_SG-Errata.pdf?4713c7)
+
+Errata Thread Links:  
+[Shadowrun 5th Edition Core Rulebook](http://forums.shadowruntabletop.com/index.php?topic=24595.0)  
+[SR5: Chrome Flesh](http://forums.shadowruntabletop.com/index.php?topic=24599.0)  
+[SR5: Court of Shadows](http://forums.shadowruntabletop.com/index.php?topic=24721.0)  
+[SR5: Data Trails](http://forums.shadowruntabletop.com/index.php?topic=24600.0)  
+[SR5: Howling Shadows](http://forums.shadowruntabletop.com/index.php?topic=24601.0)  
+[SR5: Rigger 5.0](http://forums.shadowruntabletop.com/index.php?topic=24602.0)  
+[SR5: Run & Gun](http://forums.shadowruntabletop.com/index.php?topic=24597.0)  
+[SR5: Run Faster](http://forums.shadowruntabletop.com/index.php?topic=24596.0)  
+[SR5: Street Grimoire](http://forums.shadowruntabletop.com/index.php?topic=24598.0)  
+[Shadowrun: Anarchy](http://forums.shadowruntabletop.com/index.php?topic=25224.0)
+
+
   
 "| Official | \[Forum Post]( ) | | |"
 
@@ -7,7 +27,7 @@ Page Creation Notes: Deprecated wording is to be placed in _italics_. Updated wo
 | Official (Source: Corrected 3rd printing) | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg459594#msg459594) | Submersion Costs (P. 257, Submersion) | In the second sentence of the second paragraph, replace "10 \_\*\_ (Grade X 3) Karma" with "10 \_+\_ (Grade X 3) Karma" |
 | Official (Typo correction) | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg460905#msg460905) | Correcting Item Entry (P. 98, Additional Purchases & Restrictions Table) | On the last line replace "Registering _Spirits_"  with "Registering **Sprites**"|
 | Official | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg460906#msg46906) | Typo Correction (P. 100, Character Generation Example) | In the second sentence replace rank-and-file _gag_ member with rank-and-file **gang** member |
-| Official | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg461821#msg461821)| Skill Group Maximums (P. 88, What the Numbers Mean) | The second paragraph in the second column, which begins "In character generation...", should be changed to read as follows: In character generation, the highest characters can raise a skill or skill group is 6 (skills, but not skill groups, can hit 7 if they purchase the Aptitude quality). After character generation, the highest rating a skill or skill group can hit is 12 (skills, but not skill groups, can hit 13 with the Aptitude quality).|
+| Official | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg461821#msg461821)| Skill Group Maximums (P. 88, What the Numbers Mean) | The second paragraph in the second column, which begins "In character generation...", should be changed to read as follows: **In character generation, the highest characters can raise a skill or skill group is 6 (skills, but not skill groups, can hit 7 if they purchase the Aptitude quality).  After character generation, the highest rating a skill or skill group can hit is 12 (skills, but not skill groups, can hit 13 with the Aptitude quality).** |
 | Official (Third corrected printing; also French errata) |  [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg461828#msg461828)| Insomnia and Edge (P. 81-2, Insomnia quality) | On page 82, in the first full sentence replace "regains _his_ Edge after 8 hours" with "regains **1 point of** Edge after 8 hours" |
 | Official | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg463735#msg463735) | Quality Clarification (P. 75-6, Juryrigger quality) | On page 75, change the third sentence to read as follows: **"Characters with the Juryrigger quality receive a +2 dice pool modifier for Technical skill Tests (p. 143) when juryrigging gear."** Change the third bullet point to read as follows: **"For 1D6 minutes, coax extra performance from a vehicle’s or drone’s components, increasing its Sensor or Handling by +1 (if combined with bonuses from Gearhead, the vehicle’s or drone’s critical components completely burn out at the end of the duration from being pushed well beyond their limits; at that point, the vehicle or drone becomes a big paperweight)."** |
 | Official (Typo correction; also German errata) | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg463885#msg463885) | Typo Correction (P. 73-4, Exceptional Attribute quality) | On page 74, change the first complete sentence to read as follows: **"For example, an ork character with the Exceptional Attribute quality for Strength could take his Strength attribute up to 9 before augmentations are applied, instead of the normal limit of 8."** |
