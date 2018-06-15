@@ -8,14 +8,14 @@ Page Creation Notes: Deprecated wording is to be placed in _italics_. Updated wo
 
 ## Errata Thread Links:  
 [Shadowrun 5th Edition Core Rulebook](http://forums.shadowruntabletop.com/index.php?topic=24595.0)  
+[SR5: Run & Gun](http://forums.shadowruntabletop.com/index.php?topic=24597.0)  
+[SR5: Street Grimoire](http://forums.shadowruntabletop.com/index.php?topic=24598.0)  
 [SR5: Chrome Flesh](http://forums.shadowruntabletop.com/index.php?topic=24599.0)  
 [SR5: Court of Shadows](http://forums.shadowruntabletop.com/index.php?topic=24721.0)  
 [SR5: Data Trails](http://forums.shadowruntabletop.com/index.php?topic=24600.0)  
 [SR5: Howling Shadows](http://forums.shadowruntabletop.com/index.php?topic=24601.0)  
 [SR5: Rigger 5.0](http://forums.shadowruntabletop.com/index.php?topic=24602.0)  
-[SR5: Run & Gun](http://forums.shadowruntabletop.com/index.php?topic=24597.0)  
 [SR5: Run Faster](http://forums.shadowruntabletop.com/index.php?topic=24596.0)  
-[SR5: Street Grimoire](http://forums.shadowruntabletop.com/index.php?topic=24598.0)  
 [Shadowrun: Anarchy](http://forums.shadowruntabletop.com/index.php?topic=25224.0)
 
 ### Note on Statuses: 
@@ -144,3 +144,49 @@ I've been thinking about the status lines I'm putting in the entries as I start 
 | Cells below are left for future errata thread posts|  |  |  |
 | Official | [Source]( ) | | |
 | Official | [Source]( ) | | |
+
+# SR5 Run and Gun Errata
+
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
+
+# SR5 Street Grimoire Errata
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
+
+# SR5 Chrome Flesh Errata
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
+
+# SR5 Court of Shadows Errata
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
+
+# SR5 Data Trails Errata
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
+
+# SR5 Howling Shadows Errata
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
+
+# SR5 Rigger 5.0 Errata
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
+
+# SR5 Run Faster Errata
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
+
+# SR5 Shadowrun: Anarchy Errata
+| Status | Source | Page/Section | Comment | 
+| :-----: | :-----: | :-----: | :-----: |
+|   |   |   |
