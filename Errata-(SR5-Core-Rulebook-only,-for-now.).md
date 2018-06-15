@@ -1,12 +1,12 @@
 Page Creation Notes: Deprecated wording is to be placed in _italics_. Updated wording is to be put in **bold**.  
 
-Errata Document Links:
+## Errata Document Links:
 
 [Shadowrun 5th Edition Core Rulebook](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/02/E-CAT2700E_SR5-Errata.pdf?4713c7)  
 [SR5: Run & Gun](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/09/E-CAT27002E_RG-Errata.pdf?4713c7)  
 [SR5: Street Grimoire](http://cdn.shadowruntabletop.com/wp-content/uploads/2014/09/E-CAT27003E_SG-Errata.pdf?4713c7)
 
-Errata Thread Links:  
+## Errata Thread Links:  
 [Shadowrun 5th Edition Core Rulebook](http://forums.shadowruntabletop.com/index.php?topic=24595.0)  
 [SR5: Chrome Flesh](http://forums.shadowruntabletop.com/index.php?topic=24599.0)  
 [SR5: Court of Shadows](http://forums.shadowruntabletop.com/index.php?topic=24721.0)  
@@ -18,10 +18,17 @@ Errata Thread Links:
 [SR5: Street Grimoire](http://forums.shadowruntabletop.com/index.php?topic=24598.0)  
 [Shadowrun: Anarchy](http://forums.shadowruntabletop.com/index.php?topic=25224.0)
 
-
+### Note on Statuses: 
+I've been thinking about the status lines I'm putting in the entries as I start posting things. I have three in my head. Here's what they mean at the moment; this is subject to change as things move forward and I get my sea legs under me. Generally speaking, green is good and red is bad.  
   
-"| Official | \[Forum Post]( ) | | |"
+**Provisional:** This means the team and I have come up with a solution that hasn't been addressed in other forms (older errata, errata items from the French or German licenses, a note from Jason saying "Fix this, please," that sort of thing). It's an official ruling, but it's out on a test drive, and if enough people notice something wrong, we reserve the right to fix it before we send it up the line for posting on the errata page on the website, or when getting ready for a reprint. If nothing has happened to it by then, it becomes Official. Speaking of which....  
+  
+**Official:** If something we're working on has been published in a foreign edition, or handed down from Jason, or it's a typo fix, it'll generally bypass the Provisional stage and go straight to Official. This tag will generally include a source, such as "Jason M. Hardy" (as happened with the recent correction to the _Court of Shadows_ credit listing), or "German edition" or something along those lines.  
+  
+**Superseded:** When I compile the errata sheets, as they get added on, Provisional tags will be changed to Official. Once something is listed as Official, it can still be changed (we're still fallible), but it might be a more drawn-out process. Sometimes, too, Provisional items might be flawed and the team and I have to back to the drawing board. Either way, when something changes, a new Provisional item will be created, and the one it's replacing will be marked Superseded. This tag will be followed by a link to the new item.
 
+
+# SR5 Core Rulebook Errata
 | Status | Source | Page/Section | Comment | 
 | :-----: | :-----: | :-----: | :-----: |
 | Official (Source: Corrected 3rd printing) | [Forum Post](https://forums.shadowruntabletop.com/index.php?topic=24595.msg459594#msg459594) | Submersion Costs (P. 257, Submersion) | In the second sentence of the second paragraph, replace "10 \_\*\_ (Grade X 3) Karma" with "10 \_+\_ (Grade X 3) Karma" |
@@ -89,3 +96,7 @@ Errata Thread Links:
 | Cells below are left for future errata thread posts|  |  |  |
 | Official | [Forum Post]( ) | | |
 | Official | [Forum Post]( ) | | |
+
+
+
+"| Official | \[Forum Post]( ) | | |"
