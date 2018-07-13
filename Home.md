@@ -3,12 +3,6 @@ Welcome to the chummer5a wiki! Anyone can edit this!
 Head over to the [releases](https://github.com/chummer5a/chummer5a/releases) page and download the latest release. Unzip to a folder and run Chummer5.exe.
 
 # Linux support
-## Using Mono
-1. You will need to [download & install Mono](http://www.mono-project.com/download/), an open-source implementation of .NET, on which Chummer5a relies.
-2. At the commandline, type `mono Chummer5.exe`
-3. Not all elements of Chummer are supported on non-windows platforms. Good luck!
-4. Translator doesn't seem to currently run.
-
 ## Using Wine
 1. Install wine and all the wine tools.  As of July 11th 2018 these are the latest stable versions.  Note that Fedora is used in this example if using a Debian based distro such as Ubuntu you'll need to use apt instead of dnf and the package names will be different just make sure that the x86 version of wine-devel is installed and not the default x64.
 
@@ -39,3 +33,9 @@ $ winetricks -q dotnet452 allfonts
 ```
 $ wine Chummer.exe
 ```
+
+## Using Mono
+1. You will need to [download & install Mono](http://www.mono-project.com/download/), an open-source implementation of .NET, on which Chummer5a relies.
+2. At the commandline, type `mono Chummer5.exe`
+3. Not all elements of Chummer are supported on non-windows platforms. Good luck!
+4. Translator doesn't seem to currently run.
