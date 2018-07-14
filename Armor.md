@@ -70,7 +70,7 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **mods** (optional): lists the Armor Modifications that come pre-installed with the Armor. See [#mods|**mods** Node] for more information.
 
-**gears** (optional): used to define Gear that comes pre-installed with the Armor. See [#gears|**gears** Node] for more information.
+**gears** (optional): used to define Gear that comes pre-installed with the Armor. See (#gears|**gears** Node) for more information.
 
 **source** (required): the code for the Sourcebook that this entry comes from. See [Books](https://github.com/chummer5a/chummer5a/wiki/Books).
 
