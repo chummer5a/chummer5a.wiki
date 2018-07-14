@@ -68,9 +68,9 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **forcemodcategory** (optional): when present, Armor Modifications in this special Category will be added to the list of available Armor Modifications. This is used when certain certain pieces of Armor can only take specific Armor Modifications. Incompatible with **addmodcategory**. See [#mod|**mod** Node] for more information.
 
-**mods** (optional): lists the Armor Modifications that come pre-installed with the Armor. See [#mods|**mods** Node] for more information.
+**mods** (optional): lists the Armor Modifications that come pre-installed with the Armor. See [**mods** Node|#mods] for more information.
 
-**gears** (optional): used to define Gear that comes pre-installed with the Armor. See (#gears|**gears** Node) for more information.
+**gears** (optional): used to define Gear that comes pre-installed with the Armor. See [**gears** Node|#gears] for more information.
 
 **source** (required): the code for the Sourcebook that this entry comes from. See [Books](https://github.com/chummer5a/chummer5a/wiki/Books).
 
