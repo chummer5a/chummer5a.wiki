@@ -81,7 +81,7 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
       <name />
     </mods>
 
-**name** (required): specifies an Armor Modification that comes pre-installed with the Armor. This node may appear multiple times. The value entered here must match the name of an Armor Modification. See [#mod](mod Node) for more information. This node may also have the ''rating'' attribute which specifies the Rating of the Armor Modification installed. (`<name rating="4">My Armor Mod</name>`)
+**name** (required): specifies an Armor Modification that comes pre-installed with the Armor. This node may appear multiple times. The value entered here must match the name of an Armor Modification. See [**mod** Node](#mod) for more information. This node may also have the ''rating'' attribute which specifies the Rating of the Armor Modification installed. (`<name rating="4">My Armor Mod</name>`)
 
 ## gears
     <gears>
