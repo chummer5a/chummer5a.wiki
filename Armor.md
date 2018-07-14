@@ -26,7 +26,7 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **category** (required): the name of the Armor Category. This list populates the Category list found in the Select Armor window. Categories are used to group Armor into groups such as ''Armor'', ''Clothing'', and ''Military Grade Armor''.
 
-## armor
+##armor
     <armor>
       <id />
       <name />
