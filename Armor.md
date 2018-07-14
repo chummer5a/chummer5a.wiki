@@ -50,7 +50,7 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **name** (required): the name of the piece of Armor.
 
-**category** (required): the Category that this Armor belongs to. This must match one of the Categories defined in the [#categories|**categories** Node].
+**category** (required): the Category that this Armor belongs to. This must match one of the Categories defined in the [#categories](**categories** Node).
 
 **addoncategory** (optional): additional Gear categories that can be added to the Armor as plugins. This must match one of the Categories defined in [Gear](https://github.com/chummer5a/chummer5a/wiki/Gear).
 
@@ -64,9 +64,9 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the `Rating` keyword if Ratings are enabled. See [Improvement Manager](https://github.com/chummer5a/chummer5a/wiki/Improvement-Manager) for more information.
 
-**addmodcategory** (optional): when present, Armor Modifications in this special comma-separated Category will be added to the list of available Armor Modifications. This is used when certain Armor Modifications is specific to certain pieces of Armor. See [#mod|**mod** Node] for more information.
+**addmodcategory** (optional): when present, Armor Modifications in this special comma-separated Category will be added to the list of available Armor Modifications. This is used when certain Armor Modifications is specific to certain pieces of Armor. See [**mods** Node](#mods) for more information.
 
-**forcemodcategory** (optional): when present, Armor Modifications in this special Category will be added to the list of available Armor Modifications. This is used when certain certain pieces of Armor can only take specific Armor Modifications. Incompatible with **addmodcategory**. See [#mod|**mod** Node] for more information.
+**forcemodcategory** (optional): when present, Armor Modifications in this special Category will be added to the list of available Armor Modifications. This is used when certain certain pieces of Armor can only take specific Armor Modifications. Incompatible with **addmodcategory**. See [**mods** Node](#mods) for more information.
 
 **mods** (optional): lists the Armor Modifications that come pre-installed with the Armor. See [**mods** Node](#mods) for more information.
 
@@ -81,7 +81,7 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
       <name />
     </mods>
 
-**name** (required): specifies an Armor Modification that comes pre-installed with the Armor. This node may appear multiple times. The value entered here must match the name of an Armor Modification. See [#mod|mod Node] for more information. This node may also have the ''rating'' attribute which specifies the Rating of the Armor Modification installed. (`<name rating="4">My Armor Mod</name>`)
+**name** (required): specifies an Armor Modification that comes pre-installed with the Armor. This node may appear multiple times. The value entered here must match the name of an Armor Modification. See [#mod](mod Node) for more information. This node may also have the ''rating'' attribute which specifies the Rating of the Armor Modification installed. (`<name rating="4">My Armor Mod</name>`)
 
 ## gears
     <gears>
@@ -107,13 +107,13 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **name** (required): the name of the Armor Modification.
 
-**category** (required): the Category that this Armor Modification belongs to. This should be set to ''General'' if the Armor Modification can be added to any piece of Armor. If this Armor Modification is exclusive one or more particular pieces of Armor, category can be set to a value of your choosing, such as ''Bunker Gear Helmet''. This category can then be used by addmocategory in the [#armor|**armor** Node].
+**category** (required): the Category that this Armor Modification belongs to. This should be set to ''General'' if the Armor Modification can be added to any piece of Armor. If this Armor Modification is exclusive one or more particular pieces of Armor, category can be set to a value of your choosing, such as ''Bunker Gear Helmet''. This category can then be used by addmocategory in the [#armor](**armor** Node).
 
 **armorvalue** (required): the Armor Modification's Armor Rating. This value is added to the base Armor's Rating.
 
 **maxrating** (required): the maximum Rating for this Armor Modification.
 
-**armorcapacity** (required): the Capacity this Armor Modification consumes. Pieces that consume Capacity should be enclosed in square brackets, identical to the style found in the Shadowrun 4 sourcebook. This Capacity amount only applies to Armor Suits as standard Armor instead uses the item's Rating to determine the Capacity consumed (see Maximum Armor Modifications and Armor Suit Capacity found on AR 44).
+**armorcapacity** (required): the Capacity this Armor Modification consumes. Pieces that consume Capacity should be enclosed in square brackets, identical to the style found in the Shadowrun 4 sourcebook. This Capacity amount only applies to Armor Suits as standard Armor instead uses the item's Rating to determine the Capacity consumed.
 
 **avail** (required): the Armor Modification's Availability. avail can start with ''+'' to indicate that it increases the base Armor's Availability instead. avail starting with ''+'' can also include R or F to change its Availability. For example {{+3R}} would add 3 to the parent item's Availability and make it Restricted if it was not already. This will not downgrade an item from Forbidden to Restricted - this highest restriction is always kept.
 
@@ -121,7 +121,7 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **cost** (required): the Armor Modification's Cost in Nuyen. This value is added to the base Armor's Cost. May contain the {{Rating}} keyword.
 
-**bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the {{Rating}} keyword if Ratings are enabled. See [Improvement-System|Improvement Manager] for more information.
+**bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the {{Rating}} keyword if Ratings are enabled. See [Improvement-System](Improvement Manager) for more information.
 
 **source** (required): the code for the Sourcebook that this entry comes from. See [Books](https://github.com/chummer5a/chummer5a/wiki/Books).
 
