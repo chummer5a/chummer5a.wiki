@@ -50,7 +50,7 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **name** (required): the name of the piece of Armor.
 
-**category** (required): the Category that this Armor belongs to. This must match one of the Categories defined in the [#categories](**categories** Node).
+**category** (required): the Category that this Armor belongs to. This must match one of the Categories defined in the [**categories** Node](#categories).
 
 **addoncategory** (optional): additional Gear categories that can be added to the Armor as plugins. This must match one of the Categories defined in [Gear](https://github.com/chummer5a/chummer5a/wiki/Gear).
 
