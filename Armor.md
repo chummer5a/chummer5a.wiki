@@ -39,6 +39,7 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
       <cost />
       <bonus />
       <addmodcategory />
+      <forcemodcategory />
       <mods />
       <gears />
       <source />
@@ -63,7 +64,9 @@ armor.xml (and custom_armor.xml, see [Custom Data Files](https://github.com/chum
 
 **bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the `Rating` keyword if Ratings are enabled. See [Improvement Manager](https://github.com/chummer5a/chummer5a/wiki/Improvement-Manager) for more information.
 
-**addmodcategory** (optional): when present, Armor Modifications in this special Category will be added to the list of available Armor Modifications. This is used when certain Armor Modifications is specific to certain pieces of Armor. See [#mod|**mod** Node] for more information.
+**addmodcategory** (optional): when present, Armor Modifications in this special comma-separated Category will be added to the list of available Armor Modifications. This is used when certain Armor Modifications is specific to certain pieces of Armor. See [#mod|**mod** Node] for more information.
+
+**forcemodcategory** (optional): when present, Armor Modifications in this special Category will be added to the list of available Armor Modifications. This is used when certain certain pieces of Armor can only take specific Armor Modifications. Incompatible with **addmodcategory**. See [#mod|**mod** Node] for more information.
 
 **mods** (optional): lists the Armor Modifications that come pre-installed with the Armor. See [#mods|**mods** Node] for more information.
 
