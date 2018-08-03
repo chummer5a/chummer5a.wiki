@@ -39,3 +39,53 @@ $ wine Chummer.exe
 2. At the commandline, type `mono Chummer5.exe`
 3. Not all elements of Chummer are supported on non-windows platforms. Good luck!
 4. Translator doesn't seem to currently run.
+
+# OSX support
+## Using Wine
+1. Install Homebrew
+
+```
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+2. Install xquartz using homebrew 
+
+```
+$ brew cask install xquartz
+```
+
+3. Check that [XCode](https://itunes.apple.com/fr/app/xcode/id497799835?mt=12) is up to date. If necessary update it to the latest version through appstore and accept license 
+
+```
+$ sudo xcodebuild -license
+```
+
+4. Install wine using homebrew 
+
+```
+$ brew install wine
+```
+
+5. Create the wine prefix. If you want a custom wine prefix also add WINEPREFIX="/dir/to/prefix". You'll also need to add it to all the other commands being run.  If this is the first time using wine there will be a handful of popups that show, click install on them.  Once winecfg shows up close it.
+
+```
+$ WINEARCH=win32 winecfg
+```
+
+6. Install wintericks
+
+```
+$ brew install Winetricks
+```
+
+7. Install all the dependencies for Chummer.  There might be a specific font that's needed instead of allfonts, allfonts is provided in case a change happens resulting in different fonts being loaded that currently aren't used.
+
+```
+$ winetricks -q dotnet452 allfonts
+```
+
+8. Run Chummer.  Do note that Chummer is significantly slower through wine than it is running natively on Windows.
+
+```
+$ wine Chummer.exe
+```
