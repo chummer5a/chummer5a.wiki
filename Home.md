@@ -9,7 +9,6 @@ Head over to the [releases](https://github.com/chummer5a/chummer5a/releases) pag
 ```
 $ sudo dnf install wine-devel-3.5-1.fc28.i686
 
-Known issue : Infotips don't work with wine on OSX and make the app crash.
 $ sudo dnf install wine-common-3.5-1.fc28.noarch
 
 $ sudo dnf install wine-mono-4.7.1-2.fc28.noarch
@@ -90,3 +89,5 @@ $ winetricks -q dotnet452 allfonts
 ```
 $ wine Chummer.exe
 ```
+
+Known issue : Infotips don't work with wine on OSX and make the app crash.
