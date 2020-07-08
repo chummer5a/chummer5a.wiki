@@ -1,53 +1,98 @@
-Players and GMs can enter custom or override data by creating additional Data Files. If you try to customize data by editing original data files you are likely to lose your work each time you receive a Chummer update. Custom and Override Data Files should be saved with UTF-8 encoding.
+Players and GMs can enter Custom, Override, or Amend data by creating additional data files. If you try to customize data by editing original data files, you are likely to lose your work each time you receive a Chummer update, and it will also be hard to sync these changes between multiple people. Custom, Override, and Amend files should be saved with UTF-8 encoding.
 
 # Data File Location
-Create a folder in Chummer's customdata subdirectory with a unique name, like Dave Home Campaign, to hold your custom and override data files. Later you will use the Tools - Options - Optional Rules tab to select whether your custom data is to be used when you launch Chummer. Initially your new data is not used. Keep a backup copy of this folder in a separate location to help ensure you don't lose it when upgrading or changing versions of Chummer.
+There are two options for where you can keep your custom data files:
+1. You can create a folder in Chummer's `customdata` subdirectory with a unique name, like Dave Home Campaign, to hold your Custom, Override, and Amend data files. Folders stored in the `customdata` subdirectory are automatically detected and added to the list of custom data rulesets in Chummer when the program is started, though you will still need to enable them manually. However, be warned that putting your folder there can cause it to get deleted when upgrading or changing Chummer versions, so keep a backup handy.
+2. You can create a folder anywhere on your computer to hold your Custom, Override, and Amend data files. If you place the folder inside your Chummer directory somewhere, the program will remember its location relative to the Chummer directory (which means it can keep track of it should you move your folder around), otherwise the program will remember its absolute location. Should you choose this option, you will need to manually add your folder to Chummer's list of custom rulesets: go to Tools -> Options, click the Optional Rules tab, and click the Add Custom Data Directory button.
 
-# Custom Data File Names
-Custom Data File names must start with custom and end with _[datafile].xml. For example, to create custom data for Cyberware, you could name your new file custom_cyberware.xml or custom_StuffFromOtherUsers_cyberware.xml. Custom Data can be spread across multiple Custom Data Files as long as they follow this file naming convention. GUIDs used for new items should be brand new. (A web search will locate sites that create GUIDs online.)
+# Enabling and Disabling Custom Data Files
+In order to enable or disable any folder containing custom data, you will need to go into Tools -> Options, click the Optional Rules tab, and then check the checkboxes next to the custom rulesets you wish to use. You can also adjust the load order of your enabled custom rulesets in this tab, in case you have multiple custom rulesets that affect each other's content. You will need to restart Chummer for changes to take effect. You can also automatically enable singular custom data files by placing them directly into Chummer's `data` directory, though doing so means you cannot enable or disable the file from within Chummer's options menu, and you could accidentally lose the file when upgrading or changing Chummer versions.
 
-# Override Data Files
-Similar to Custom Data Files, you can create Override Data Files which override the content in Chummer's base data files. A GUID used for an override must match that used on the original item. This is useful for changing the BP value of Qualities or changing the bonus information of an item. Override Data Files must start with override and end with _[datafile].xml. For example, to create override data for Cyberware, you could name your new file override_cyberware.xml or override_StuffFromOtherUsers_cyberware.xml. Override Data can be spread across multiple Override Data Files as long as they follow this file naming convention. The XML data in the override file completely replaces the matching item in the base data file, so it is recommended you copy the XML from the base data file into your override file and then make the desired changes.
+# Custom Data File Types
+## Custom Files
+Custom files are designed for when you wish to add new content without any special bells or whistles. Their file names must start with `custom` and end with `_[datafile].xml`, where [datafile] corresponds to the type of data being added by the given Custom file. For example, if you wanted to add a new piece of cyberware for a Flashlight retinal implant, you could create a new file called `custom_cyberware.xml`, `custom_flashlighteyes_cyberware.xml`, or `custom_coolstuff_cyberware.xml` (among others) and add a complete entry for Flashlight eyes inside. Custom Data can be spread across multiple Custom Data Files as long as they follow this file naming convention. GUIDs used for new items should be brand new and completely unique to each item; a web search will locate sites that create GUIDs online.
 
-# Amend Data Files
-Amend Data Files are significantly more powerful versions of Override Data Files. They are capable of selectively modifying a given node's contents, or applying the same change to multiple nodes using xpath filters. Amend Data File names must start with amend_ and end with _[datafile].xml. For example, to create amend data for Qualities, you could name your new file amend_qualities.xml or amend_StuffFromOtherUsers_qualities.xml.
+Chummer comes with many examples of Custom files that you can consult if you are lost. Each can be found in one of the folders that come with Chummer when you download it, located inside Chummer's customdata subdirectory.
 
-In order to elect which nodes should be modified, either an ID or Name node is required, or an xpathfilter attribute on the parent node. This selection is performed by cycles of target -> operate, with default operations being specified according to the node type.
-Targeting works by detecting all nodes of the same name at the current level as given in the amend file that comply with xpathfilter if it's defined, otherwise it builds a filter based on matching id child nodes (name child nodes if no id is defined) and matching child nodes with the attribute isidnode="True". If there's still no filter defined after all that, then all nodes of the same name at the current level are targets.
+## Override Files
+Override files are designed for when you wish to completely replaced a piece of existing content. Their file names must start with `override` and end with `_[datafile].xml`, where [datafile] corresponds to the type of data being overwritten by the given Override file. Chummer locates the content that you wish to override by matching your provided GUID with that of the original item. For example, if you wanted to replace the Jack of All Trades quality with a different effect, you could create a new file called `override_qualities.xml`, `override_JoAT_qualities.xml`, or `override_coolstuff_qualities.xml` (among others) and add an entry for the new effect you want the quality to have inside, making sure to match your entry's id tag with the id tag of the Jack of All Trades quality in the base Chummer data files. Override Data can be spread across multiple Override Data Files as long as they follow this file naming convention. Remember that the XML data in the override file completely replaces that of their matching items' in the base data file, so it is recommended you copy the XML from the base data file into your override file and then make the desired changes.
 
-An ID and/or a Name field must be specified for all items regardless, as that is how the system identifies what data to amend. Sub-elements with children that also have ID and/or Name fields (e.g. metavariants lists inside metatype entries) will be treated the same way as their parents, i.e. only nodes present in the amending file will be overwritten, added, or removed.
-Operate then performs an operation on all nodes that were targeted with only one exception (addnode). 
+Chummer comes with a few examples of Override files that you can consult if you are lost. Each can be found in one of the folders that come with Chummer when you download it, located inside Chummer's customdata subdirectory.
 
-* **replace** wholesale replaces all targeted nodes with data that is defined by the amending node. 
+## Amend Data Files
+Amend files are designed as significantly more versatile and/or powerful versions of Override files, though they can even replace Custom files if you wanted to. They are capable of selectively modifying a given node's contents instead of replacing everything outright (the way that Override files would), adding new content in specific locations instead of only in the bottom-most location (the way that Custom files would), applying the same change simultaneously to multiple nodes using xpath filters, and more. Their file names must start with `amend_` and end with `_[datafile].xml`, where [datafile] corresponds to the type of data being overwritten by the given Amend file. For example, if you wanted to decrease the Firewall rating of the Poseidon Proteus RCC, you could create a new file called `amend_gear.xml`, `amend_poseidonproteus_gear.xml`, or `amend_coolstuff_gear.xml` (among others) and add the appropriate amend entry inside. Custom Data can be spread across multiple Custom Data Files as long as they follow this file naming convention.
+
+Though the way Amend files are structured can be complicated, minor changes with an Amend file can be done very easily. If you just want to replace a few parameters in existing data, you can just use the same format that you would for an Override file, but only specify the existing node's id (or name) and the data that you wish to replace; unlike Override files, Amend files do not replace all XML data, only the data that you have specified. If you wish to do anything more complicated though, a detailed explanation of the Amend system can be found below. Chummer comes with many examples of Amend files of varying complexity that you can consult if you are lost. Each can be found in one of the folders that come with Chummer when you download it, located inside Chummer's `customdata` subdirectory.
+
+The Amend system works by repeatedly performing cycles of finding a target(s), then operating on it/them, then finding a target(s), then operating on it/them, and so on and so forth. This can be abbreviated as a "target -> operate" cycle, and there is only a single exception to Amend files being processed this way (which will be mentioned later). The reason you do not have to know about or deal with this system if you are making simple changes is because Chummer has a set of default "target" and "operate" settings that it chooses from depending on context, and these are set up such that simple changes can rely on these default settings alone.
+
+For the "target" step, the Amend system supports four methods of finding which node(s) to target. The first method looks for an `id` child node in the current Amend node and tries to find a node with a matching `id` child node in Chummer's data at the same level. The second method looks for a `name` child node in the current Amend node and tries to find a node with a matching `name` child node in Chummer's data at the same level, but only if the first method failed. These two methods are why using a format identical to an Override file works; however, keep in mind that only one of the two is necessary, which, among other things, lets you change the name of existing content using an Amend file. The third method looks for any child nodes in the current Amend node that have the attribute `isidnode="True"` and tries to find a node with a child node in Chummer's data at the current level whose name and content both match the Amend node's `isidnode="True"` child node. This is effectively identical to the first two methods, but instead of being forced to use a matching `id` or `name` child node, you can use a match based on any child node that you wish. The fourth and final method is the most powerful: you specify an `xpathfilter` attribute in your Amend node and directly match to targets that satisfy an [XPath](https://www.w3schools.com/xml/xpath_intro.asp) query in Chummer's data starting from the same level. If the `xpathfilter` attribute is present in the current Amend node, it overrides all other previously mentioned methods. If none of these targeting methods apply, Chummer defaults to targeting all nodes at the same level that have the same name as the Amend node.
+
+For the "operate" step, if any targets were found, Chummer performs a specific operation on all nodes that were targeted. Chummer supports the following operations for Amend nodes:
+
+* **replace** completely replaces all targeted nodes with data that is defined by the amending node. This is similar to how Override files work.
 * **remove** removes all targeted nodes.
-* **addnode** doesn't actually go through the filtering step and just adds one instance of the amending node to the previously targeted location.
-* **append** adds text onto the end of the existing content if the node contains pure text, otherwise it functions like addnode.
-* **recurse** is special in that doesn't actually manipulate data. Instead, it tells the system to recurse and repeat the target -> operate procedure on the children of all targeted nodes.
+* **addnode** adds one instance of the amending node, complete with all children, to all previously targeted locations. It is the only exception to the "target -> operate" cycle, as no targeting step is actually performed. This is similar to how Custom files work.
+* **append** adds text onto the end of the existing content if the target nodes contain pure text. If no target is found, it functions like **addnode**.
+* **regexreplace** functions like **replace**, but uses the contents of a specified `regexpattern` attribute as a Regular Expression pattern for determining how text contents should be replaced. If no `regexpattern` attribute is specified, it functions just like **replace**, otherwise this operation ignores all non-text contents found in the targeted nodes.
+* **recurse** is special in that doesn't actually manipulate data. Instead, it tells the system to recurse and repeat the "target -> operate" procedure on the children of all targeted nodes, which is what lets Amend files make their changes anywhere you want them. If no target is found, Chummer will still step through the Amend node as usual, but it will ignore any operations found inside of it that have no effect without a target.
 
-If no amendoperation is specified, recurse is the default if the amending node has children, append is the default if the amending node does not have children but no targets were detected (basically behaving like addnode), and replace is the default if the amending node does not have children and at least one target was detected.
-If addifnotfound="True" is defined for the amending node and the operation is either recurse or replace, the program will act as if the amending node is using addnode if no targets were detected.
+While only **addnode** and **append** really do anything if there are targets on which to operate, you can also use a special setting that will make Chummer treat **replace** and **recurse** as if they were **addnode** should no targets be found. Amend nodes with the attribute `addifnotfound="True"` will cause **recurse** or **replace** to behave as if they were **addnode** should no targets be found.
 
-## Examples
-In order to change the karma cost of the Wildcard Chimera quality to 10, you could use the below XML. An expanded example including the default operations follows, showing what is done.
+The operation that Chummer performs can be specified with an `amendoperation` attribute in the Amend node, e.g. `amendoperation="remove"` or `amendoperation="addnode"`. If no `amendoperation` attribute is specified, Chummer uses the following defaults: **recurse** if the current Amend node has children, **append** if the current Amend node does not have children and no targets were detected (basically behaving like **addnode**), and **replace** with `addifnotfound="True"` if the amending node does not have children and at least one target was detected.
+
+# File Structures for Custom Data
+Chummer is very particular about the way in which custom data files are to be formatted. Make sure your Custom file is 100% valid and properly formatted before attempting to use it with Chummer. Invalid/improperly formatted files that cannot be read may cause Chummer to crash. If your data file causes Chummer to crash, edit your file and try again. As a last resort, to get Chummer working again, you can remove the offending file from your enabled custom data directories, or you can open the `settings/default.xml` file, remove your directory from the list of `customdirectorynames`, and then reload Chummer.
+
+## Custom and Override File Structures
+Data in Custom and Override Files follow the same data structure as in base data files. See the description of each data file type for more detail.
+
+The easiest way to start a new Custom file is to copy an existing base data file. The `<version>` tag can be safely removed from your new file. When you are done editing it, your Custom file should only contain items (identified by GUID) that are not in the base Data File. If a duplicate item exists (same GUID), the information from the base Data File will be used.
+
+Here is an example of how the contents of Custom file that adds a Flashlight eyeware could look like. You can find more examples of Custom files inside various folders in Chummer's `customdata` subdirectory.
 ```xml
 <chummer>
-  <qualities>
-    <quality>
-      <name>Wildcard Chimera</name>
-      <karma>10</karma>
-    </quality>
-  </qualities>
-</chummer>
-<chummer amendoperation="recurse">
-  <qualities amendoperation="recurse">
-    <quality xpathfilter="name='Wildcard Chimera'" amendoperation="recurse">
-      <karma amendoperation="replace">10</karma>
-    </quality>
-  </qualities>
+   <cyberwares>
+        <cyberware>
+            <id>GUID-GOES-HERE</id> <!--- IMPORTANT: You absolutely MUST include a new GUID with a new item, or copy the current item if making an existing item. www.guidgen.com makes GUIDs -->
+            <name>Flashlight</name>
+            <limit>False</limit>
+            <category>Eyeware</category>
+            <rating>0</rating>
+            <ess>0.1</ess>
+            <capacity>[1]</capacity>
+            <avail>2</avail>
+            <cost>1000</cost>
+            <source>SR5</source>
+            <page>0</page>
+        </cyberware>
+    </cyberwares>
 </chummer>
 ```
 
-In order to hide the Bad Rep quality, you could use the below XML.
+## Amend File Structure
+Here are a few examples of how the contents of an Amend file could look, each one followed by an expanded example showing Chummer's defaults for each node. You can find more examples of Amend files inside various folders in Chummer's `customdata` subdirectory.
+
+The following example changes the nuyen cost of the Squatter lifestyle to 250.
+```xml
+<chummer>
+  <lifestyles>
+    <lifestyle>
+      <name>Squatter</name>
+      <cost>250</cost>
+    </lifestyle>
+  </lifestyles>
+</chummer>
+<chummer amendoperation="recurse">
+  <lifestylesamendoperation="recurse">
+    <lifestyle xpathfilter="name='Squatter'" amendoperation="recurse">
+      <cost amendoperation="replace">250</cost>
+    </lifestyle>
+  </lifestyles>
+</chummer>
+```
+
+The following example hides the Bad Rep quality from the list of qualities that characters can acquire.
 ```xml
 <chummer>
   <qualities>
@@ -59,37 +104,28 @@ In order to hide the Bad Rep quality, you could use the below XML.
 </chummer>
 <chummer amendoperation="recurse">
   <qualities amendoperation="recurse">
-    <quality xpathfilter="name='Wildcard Chimera'" amendoperation="recurse">
+    <quality xpathfilter="name='Bad Rep'" amendoperation="recurse">
       <hide amendoperation="addnode" />
     </quality>
   </qualities>
 </chummer>
 ```
-# Custom Data File Structure
-Data in Custom and Override Data Files follow the same data structure as base Data Files. See the description of each Data File type for more detail.
 
-The easiest way to start a new Custom Data File is to copy an existing base Data File. The &lt;version> tag can be safely removed from your new file. When you are done editing it, your Custom Data File should only contain items (identified by GUID) that are not in the base Data File. If a duplicate item exists (same GUID), the information from the base Data File will be used.
-
-Make sure your Custom Data File is 100% valid and properly formatted before attempting to use it with Chummer. Invalid/improperly formatted files that cannot be read may cause Chummer to crash. When you are ready to try your file
-use the Tools - Options - Optional Rules tab to enable the directory you made. If your data file does cause Chummer to crash you can edit your file and try again. As a last resort, to get Chummer working again, you can edit the default.xml file to remove your directory from the list of customdirectorynames and then reload Chummer.
-
-# Example
-    <chummer>
-        <cyberwares>
-            <cyberware>
-                <id>GUID-GOES-HERE</id> <!--- IMPORTANT: You
-                absolutely MUST include a new GUID with a new
-                item, or copy the current item if making an
-                existing item. www.guidgen.com makes GUIDs -->
-                <name>Custom Cyberware Item</name>
-                <category>Bodyware</category>
-                <rating>0</rating>
-                <ess>1</ess>
-                <capacity>0</capacity>
-                <avail>0</avail>
-                <cost>0</cost>
-                <source>SR5</source>
-                <page>0</page>
-            </cyberware>
-        </cyberwares>
-    </chummer>
+The following example removes all extra requirements for learning the Mana Choke martial arts technique, which allows it to be learned by people without a Magic rating.
+```xml
+<chummer>
+  <techniques>
+    <technique>
+      <name>Mana Choke</name>
+      <required amendoperation="remove" />
+    </technique>
+  </techniques>
+</chummer>
+<chummer amendoperation="recurse">
+  <techniques amendoperation="recurse">
+    <technique xpathfilter="name='Mana Choke'" amendoperation="recurse">
+      <required amendoperation="remove" />
+    </technique>
+  </techniques>
+</chummer>
+```
