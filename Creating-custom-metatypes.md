@@ -1,7 +1,7 @@
 Creating a custom metatype requires that a custom_metatypes.xml file be created; to support Priority or Sum to Ten build methods, you will also be required to make an amend_priorities.xml file. 
 
 # custom_metatypes.xml example
-
+```xml
 <chummer>
   <categories>
     <category>Metahuman</category>
@@ -120,8 +120,9 @@ Creating a custom metatype requires that a custom_metatypes.xml file be created;
     </metatype>
   </metatypes>
 </chummer>
+```
 #amend_priorities.xml example
-
+```xml
 <chummer>
   <priorities>
     <priority>
@@ -144,3 +145,4 @@ Creating a custom metatype requires that a custom_metatypes.xml file be created;
     </priority>
   </priorities>
 </chummer>
+```
