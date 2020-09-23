@@ -84,7 +84,7 @@ The following example changes the nuyen cost of the Squatter lifestyle to 250.
   </lifestyles>
 </chummer>
 <chummer amendoperation="recurse">
-  <lifestylesamendoperation="recurse">
+  <lifestyles amendoperation="recurse">
     <lifestyle xpathfilter="name='Squatter'" amendoperation="recurse">
       <cost amendoperation="replace">250</cost>
     </lifestyle>
