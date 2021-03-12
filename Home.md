@@ -72,7 +72,7 @@ $ brew install wine
 $ WINEARCH=win32 winecfg
 ```
 
-6. Install wintericks
+6. Install Winetricks
 
 ```
 $ brew install Winetricks
