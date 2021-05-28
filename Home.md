@@ -25,7 +25,7 @@ $ WINEARCH=win32 winecfg
 3. Install all the dependencies for Chummer.  There might be a specific font that's needed instead of allfonts, allfonts is provided in case a change happens resulting in different fonts being loaded that currently aren't used.
 
 ```
-$ winetricks -q dotnet452 allfonts
+$ winetricks -q dotnet472 allfonts
 ```
 
 4. Run Chummer.  Do note that Chummer is significantly slower through wine than it is running natively on Windows.
