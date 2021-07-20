@@ -133,7 +133,7 @@ The following example removes all extra requirements for learning the Mana Choke
 
 # Manifest Data
 
-Since Nightly-v5.214.127 every custom data folder can have a `Manifest.xml`. This Manifest can hold information about the author(s), version, content, dependencies and incompatibilities.
+Since Nightly-v5.214.127 every custom data folder should have a `Manifest.xml`. This Manifest can hold information about the author(s), version, content, dependencies and incompatibilities.
 
 Every manifest needs to contain a unique guid (www.guidgen.com). All other information are optional.
 
