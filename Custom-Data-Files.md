@@ -129,3 +129,69 @@ The following example removes all extra requirements for learning the Mana Choke
   </techniques>
 </chummer>
 ```
+
+
+# Manifest Data
+
+Since Nightly-v5.214.127 every custom data folder can have a `Manifest.xml`. This Manifest can hold information about the author(s), version, content, dependencies and incompatibilities.
+
+Every manifest needs to contain a unique guid (www.guidgen.com). All other information are optional.
+
+## Nodes
+
+### Version
+Versions are given as decimal.
+
+`<version>1.2</version>`
+
+### Authors
+Authors can contain one ore more authors who each need a name. It is also neceserry to define if a author is a main author. Those will be specially marked in Chummer.
+
+``` xml
+<authors>
+   <author>
+      <name>Francis</name>
+      <main>True</main>
+   </author>
+   <author>
+      <name>Peterson</name>
+      <main>False</main>
+   </author>
+</authors>
+```
+
+### Descriptions
+Descriptions are language specific and require a language code. Chummer will try to show the correct one and default to your default language if possible at all.
+
+``` xml
+<descriptions>
+   <description>
+      <text>This custom data file will change all assault rifles to deal 5 more damage, because they really needed a buff you know!</text>
+      <lang>en-us</lang>
+   </description>
+</descriptions>
+```
+
+### Dependencies
+A dependency is another custom data file, that needs to be loaded for this file to work correctly.
+A custom data folder can have any number of dependencies. Such an dependency is defined by a `guid` and version range (minversion,maxversion). This version range is inclusive. That means the given number will also be accepted.
+If no min or maxversion is given an open end is assumed. If no version information is given at all, only the `guid` is used to identify the needed custom data.
+
+The name node is not strictly required, but should be included for readability!
+
+The following example requires another custom data with the `guid a8d6147d-68e9-4286-80fd-8f9ee4eb6cbd` and the `version` has to be at least 2.
+
+``` xml
+<dependencies>
+  <dependency>
+    <name>Needed example file</name>
+    <guid>a8d6147d-68e9-4286-80fd-8f9ee4eb6cbd</guid>
+    <minversion>2</minversion>
+  </dependency>
+</dependencies>
+```
+
+### Incompatibilities
+Incompatibility work in an analogue way to dependencies. Just that those custom data files shouldn't be active.
+
+Chummer won't enforce neither incompatibilities nor dependencies, but will warn the user if they aren't fullfilled. 
