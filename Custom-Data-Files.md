@@ -133,21 +133,23 @@ The following example removes all extra requirements for learning the Mana Choke
 
 # Manifest Data
 
-Since Nightly-v5.214.127 every custom data folder should have a `Manifest.xml`. This Manifest can hold information about the author(s), version, content, dependencies and incompatibilities.
+Since Nightly-v5.214.127 every custom data folder should have a `Manifest.xml`. This Manifest can hold information about the author(s), version, content, dependencies, and incompatibilities.
 
-Every manifest needs to contain a unique guid (www.guidgen.com). All other information are optional.
+Every manifest needs to contain a unique GUID (www.guidgen.com). All other information is optional.
 
 ## Nodes
 
 ### Version
-Versions are given as decimal.
+Versions are given as one to four different numbers separated by periods. Examples:
 
 `<version>1.2</version>`
 
-### Authors
-Authors can contain one ore more authors who each need a name. It is also neceserry to define if a author is a main author. Those will be specially marked in Chummer.
+`<version>5.201.2</version>`
 
-``` xml
+### Authors
+Authors can contain one or more authors, with each entry needing a name. One author should be defined as the main author, who will be specially marked as such in Chummer. Example:
+
+```xml
 <authors>
    <author>
       <name>Francis</name>
@@ -161,21 +163,25 @@ Authors can contain one ore more authors who each need a name. It is also necese
 ```
 
 ### Descriptions
-Descriptions are language specific and require a language code. Chummer will try to show the correct one and default to your default language if possible at all.
+Descriptions are language-specific and require a language code. Chummer will try to show the one that matches its current UI language and will otherwise default to US English if it is available.
 
 ``` xml
 <descriptions>
    <description>
-      <text>This custom data file will change all assault rifles to deal 5 more damage, because they really needed a buff you know!</text>
+      <text>This custom data folder will change all assault rifles to deal 5 more damage because they really needed a buff!</text>
       <lang>en-us</lang>
+   </description>
+   <description>
+      <text>Dieser Ordner erhöht die Schaden von Sturmgewehren um 5. Geil, ne?</text>
+      <lang>de-de</lang>
    </description>
 </descriptions>
 ```
 
 ### Dependencies
-A dependency is another custom data file, that needs to be loaded for this file to work correctly.
-A custom data folder can have any number of dependencies. Such an dependency is defined by a `guid` and version range (minversion,maxversion). This version range is inclusive. That means the given number will also be accepted.
-If no min or maxversion is given an open end is assumed. If no version information is given at all, only the `guid` is used to identify the needed custom data.
+Dependencies are other custom data folders that need to be loaded for a given folder to work correctly. Chummer will not force a user to enable any datasets on which the given dataset is dependent, but it will warn users if any dependencies are not met.
+A custom data folder can have any number of dependencies. A dependency is defined by a `guid` and version range `(minversion,maxversion)`. This version range is inclusive, meaning that the given numbers will also be accepted.
+If no minversion or maxversion is given, the range is assumed to be open-ended. If no version information is given at all, only the `guid` is used to identify the requested custom dataset.
 
 The name node is not strictly required, but should be included for readability!
 
@@ -192,6 +198,4 @@ The following example requires another custom data with the `guid a8d6147d-68e9-
 ```
 
 ### Incompatibilities
-Incompatibility work in an analogue way to dependencies. Just that those custom data files shouldn't be active.
-
-Chummer won't enforce neither incompatibilities nor dependencies, but will warn the user if they aren't fullfilled. 
+Incompatibilities are analogous to dependencies and work with the same syntax. Rather than requiring certain datasets to be enabled for the given dataset to work though, incompatibilities signal that the given custom dataset will not work (properly) if any of the specified custom datasets are enabled.
