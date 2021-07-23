@@ -183,7 +183,7 @@ Dependencies are other custom data folders that need to be loaded for a given fo
 A custom data folder can have any number of dependencies. A dependency is defined by a `guid` and version range `(minversion,maxversion)`. This version range is inclusive, meaning that the given numbers will also be accepted.
 If no minversion or maxversion is given, the range is assumed to be open-ended. If no version information is given at all, only the `guid` is used to identify the requested custom dataset.
 
-The name node is not strictly required, but should be included for readability!
+The name node is not used for identification, but is strictly required. Because tooltips will be useless to the user without a name to display.
 
 The following example requires another custom data with the `guid a8d6147d-68e9-4286-80fd-8f9ee4eb6cbd` and the `version` has to be at least 2.
 
