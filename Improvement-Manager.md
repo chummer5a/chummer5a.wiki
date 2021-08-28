@@ -32,6 +32,13 @@ Contents
 -   [Limitations](#Limitations_2)
 -   [Example](#Example_2)
 
+[addspell](#addspell)
+
+-   [Attributes](#Attributes_2)
+-   [Elements](#Elements_2)
+-   [Limitations](#Limitations_2)
+-   [Example](#Example_2)
+
 [adeptlinguistics](#adeptlinguistics)
 
 -   [Attributes](#Attributes_3)
@@ -653,6 +660,42 @@ None.
 **aug** Maximum Augmented value allowed for the Special Attribute.
 
 **val** Starting value for the Special Attribute.
+
+##### Limitations
+
+None.
+
+##### Example
+
+The following example adds the Magic Special Attribute to a character with a minimum and start value of 1, maximum value and maximum augmented value of 6. 
+
+```XML
+<bonus>
+  <addaddtribute>
+    <name>MAG</name>
+    <min>1</min>
+    <max>6</max>
+    <aug>6</aug>
+    <val>1</val>
+  </addattribute>
+</bonus>
+```
+
+### addspell
+
+Adds a Spell to the character. The character will still need to be magic-enabled in some way to allow access to the Spells and Spirits tab.
+
+##### Attributes
+
+**alchemical** Boolean. If present, sets the spell's Alchemical state. 
+**extended** Boolean. If present, sets the spell's Extended state.
+**limited** Boolean. If present, sets the spell's Limited state. 
+**select** String. If present, appends the "select" value to the spell. Typically used to indicate a specific target or element for spells. 
+**usesunarmed** Boolean. If present, sets the spell's UsesUnarmed property. This causes the spell's active skill to be calculated using the Unarmed Combat skill of the character instead of the Spellcasting skill. 
+
+##### Elements
+
+None. The innertext of the node should be the name of the spell.
 
 ##### Limitations
 
