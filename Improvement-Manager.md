@@ -1807,7 +1807,7 @@ Adjusts the amount of Nuyen a character has by the amount specified. This can pu
 
 ##### Attributes
 
-None.
+**condition** Specifies a condition under which the Nuyen is used. Only "Stolen" is supported mechanically, see example. Other strings will not be displayed or have any effect.  
 
 ##### Elements
 
@@ -1827,6 +1827,13 @@ The following example increases a character's Nuyen amount by 15000.
 </bonus>
 ```
 
+The following example increases a character's Nuyen amount by 15000, specifying that the money may only be spent on goods flagged as Stolen. 
+
+```XML
+<bonus>
+<nuyenamt condition="Stolen">15000</nuyenamt>
+</bonus>
+```
 ### nuyenmaxbp
 
 Adjusts the maximum number of Build Points that a character can spend on Nuyen during character creation.
