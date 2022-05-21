@@ -703,17 +703,11 @@ None.
 
 ##### Example
 
-The following example adds the Magic Special Attribute to a character with a minimum and start value of 1, maximum value and maximum augmented value of 6. 
+The following example adds the Alter Ballistics spell to a character with the alchemical flag set to true, which will set it as an alchemical preparation. 
 
 ```XML
 <bonus>
-  <addaddtribute>
-    <name>MAG</name>
-    <min>1</min>
-    <max>6</max>
-    <aug>6</aug>
-    <val>1</val>
-  </addattribute>
+  <addspell alchemical="True">Alter Ballistics</addspell>
 </bonus>
 ```
 
