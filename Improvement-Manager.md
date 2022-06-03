@@ -1743,6 +1743,75 @@ The following example improves a character's Movement Rate by 50%.
 </bonus>
 ```
 
+
+### movementpercent
+
+Adjusts a character's Movement Rate by the specified percent.
+
+##### Attributes
+
+None.
+
+##### Elements
+
+None.
+
+##### Limitations
+
+None.
+
+##### Example
+
+The following example improves a character's Movement Rate by 50%. 
+
+```XML
+<bonus>
+<movementpercent>50</movementpercent>
+</bonus>
+```
+
+
+### naturalweapon
+
+Adds a 'natural' weapon to the character, as defined by the data in the improvement rather than weapons.xml. 
+
+##### Attributes
+
+None.
+
+##### Elements
+
+**name** Name of the weapon. If not specified, will use the name of the Improvement instead.
+**reach** Integer value of the weapons Reach stat. Required.
+**damage** String value of the weapon's Damage stat. If not provided, will be empty. 
+**ap** String value of the weapons AP stat. If not provided, will be empty. 
+**useskill** String value of the Skill that the weapon should use. If not specified will default to empty, which may cause it to use an unexpected skill such as Pistols.
+**accuracy** String value of the Accuracy of the weapon. If not provided, will be empty. 
+**source** String value of the Sourcebook. Defaults to SR5 if not provided. Note that this will ignore enabled-book status, as the weapon is provided directly rather than by querying the XML data. 
+**page** String value of the Page on which the weapon can be found in a sourcebook. Will default to 0. 
+##### Limitations
+
+None.
+
+##### Example
+
+The following example creates a natural weapon for a Falconine Shapeshifter.
+
+```XML
+<bonus>
+  <naturalweapon>
+    <name>Bite (Falconine Form)</name>
+    <reach>0</reach>
+    <damage>(STR+2)P</damage>
+    <ap>-1</ap>
+    <useskill>Unarmed Combat</useskill>
+    <accuracy>Physical</accuracy>
+    <source>RF</source>
+    <page>105</page>
+  </naturalweapon>
+</bonus>
+```
+
 ### newspellkarmacost
 
 Adjust the cost of spells purchased with karma by the selected amount. 
