@@ -3090,3 +3090,32 @@ The following example adjusts the Damage a character does with Clubs by 1.
 
 
 [Example Interaction](#interaction)
+### Weapon accessory giving adept power
+#### custom_weapons
+```XML
+<accessory>
+      <id>5b56b47a-79e8-4d26-83d4-78a7c27b00fb</id>
+      <name>[Name of accessory]</name>
+      <mount></mount>
+      <avail>0</avail>
+      <cost>0</cost>
+      <source>[some book]</source>
+      <page>0</page>
+	  <accuracy>1</accuracy>
+	  <conceal>0</conceal>
+	  <dicepool>0</dicepool>
+      <rating>0</rating>
+	  <required>
+        <weapondetails>
+          <type>Melee</type>
+        </weapondetails>
+      </required>
+	  <gears>
+        <usegear>
+          <name>[Name of gear]</name>
+          <category>[category of gear]</category>
+	  <addimprovements>True</addimprovements>
+        </usegear>
+      </gears>
+    </accessory>
+```
