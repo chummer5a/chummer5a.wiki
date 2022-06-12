@@ -606,6 +606,8 @@ Contents
 -   [Limitations](#Limitations_83)
 -   [Example](#Example_83)
 
+[Example Interaction](#interaction)
+
 * * * * *
 
 --->
@@ -3089,9 +3091,10 @@ The following example adjusts the Damage a character does with Clubs by 1.
 ```
 
 
-[Example Interaction](#interaction)
-### Weapon accessory giving adept power
-#### custom_weapons
+
+### Interactions
+#### Weapon accessory giving adept power
+##### custom_weapons
 ```XML
 <accessory>
       <id>5b56b47a-79e8-4d26-83d4-78a7c27b00fb</id>
