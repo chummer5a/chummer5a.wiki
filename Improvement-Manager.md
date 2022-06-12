@@ -3088,4 +3088,5 @@ The following example adjusts the Damage a character does with Clubs by 1.
 </bonus>
 ```
 
-[Example Interactions](#interactions)
+
+[Example Interaction](#interaction)
