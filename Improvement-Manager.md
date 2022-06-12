@@ -3087,3 +3087,5 @@ The following example adjusts the Damage a character does with Clubs by 1.
 </weaponcategorydv>
 </bonus>
 ```
+
+[Example Interactions](#interactions)
