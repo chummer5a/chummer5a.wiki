@@ -3096,19 +3096,19 @@ The following example adjusts the Damage a character does with Clubs by 1.
 #### Weapon accessory giving adept power
 ##### custom_weapons
 ```XML
-<accessory>
-      <id>5b56b47a-79e8-4d26-83d4-78a7c27b00fb</id>
+    <accessory>
+      <id>[id]</id>
       <name>[Name of accessory]</name>
       <mount></mount>
       <avail>0</avail>
       <cost>0</cost>
       <source>[some book]</source>
       <page>0</page>
-	  <accuracy>1</accuracy>
-	  <conceal>0</conceal>
-	  <dicepool>0</dicepool>
+      <accuracy>1</accuracy>
+      <conceal>0</conceal>
+      <dicepool>0</dicepool>
       <rating>0</rating>
-	  <required>
+      <required>
         <weapondetails>
           <type>Melee</type>
         </weapondetails>
@@ -3121,4 +3121,21 @@ The following example adjusts the Damage a character does with Clubs by 1.
         </usegear>
       </gears>
     </accessory>
+```
+##### custom_gear
+```XML
+    <gear>
+      <id>[id]</id>
+      <name>[Name of gear]</name>
+      <category>[category of gear]</category>
+      <avail>0</avail>
+      <cost>0</cost>
+      <source>[source]</source>
+      <page>0</page>
+      <bonus>
+        <specificpower>
+          <name>Elemental Weapon</name>
+        </specificpower>
+      </bonus>
+    </gear>
 ```
