@@ -31,18 +31,3 @@ echoes.xml (and custom_echoes.xml, see [Custom Data Files](Custom%20Data%20Files
 **source** (required): the code for the Sourcebook that this entry comes from. See [books.xml](books-xml.ashx "books.xml").
 
 **page** (required): the page number this item can be found on in the Sourcebook.
-
-## <a id="required"></a>required Node
-    <required>
-       <allof />
-    </required>
-**allof** (required): all of the requirements listed in this node must be met in order for the Echo to be selected. See [**allof** Node](#requiredspecific "allof Node") for more information.
-
-## <a id="requiredspecific"></a>allof Nodes
-    <allof>
-       <echo />
-       <quality />
-    </allof>
-**echo** (optional): the name of an Echo that is required to select this Echo. This node may appear multiple times.
-
-**quality** (optional): the name of a Quality that is required to select this Echo. This node may appear multiple times. See [qualities.xml](qualities-xml.ashx "qualities.xml") for more information.
