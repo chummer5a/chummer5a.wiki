@@ -18,16 +18,16 @@ $ sudo dnf install wine-mono-4.7.1-2.fc28.noarch
 $ sudo dnf install winetricks-20180603-1.fc28.noarch
 ```
 
-2. Create the wine prefix. If you want a custom wine prefix also add WINEPREFIX="/dir/to/prefix". You'll also need to add it to all the other commands being run. If this is the first time using wine there will be a handful of popups that show, click install on them. Once winecfg shows up close it.
+2. Create the wine prefix. If you want a custom wine prefix also add WINEPREFIX="/dir/to/prefix", which is generally good practice. You'll also need to add it to all the other commands being run. If this is the first time using wine there will be a handful of popups that show, click install on them. Once winecfg shows up go to 'Libraries', and add override for the mshtml (native) library.
 
 ```
 $ WINEARCH=win32 winecfg
 ```
 
-3. Install all the dependencies for Chummer. There might be a specific font that's needed instead of allfonts, allfonts is provided in case a change happens resulting in different fonts being loaded that currently aren't used.
+3. Install all the dependencies for Chummer. There might be a specific font that's needed instead of allfonts, allfonts is provided in case a change happens resulting in different fonts being loaded that currently aren't used. Due to a recent update in WINE the original implementation of gecko and internet explorer 11 does not seem to work to preview the character sheet, because of this it is recommended to install internet explorer 8 as a workaround.
 
 ```
-$ winetricks -q dotnet48 allfonts
+$ winetricks -q dotnet48 allfonts msls31 ie8
 ```
 
 4. Run Chummer. Note that Chummer is significantly slower through wine than it is running natively on Windows.
@@ -35,6 +35,8 @@ $ winetricks -q dotnet48 allfonts
 ```
 $ wine Chummer.exe
 ```
+
+5. Go to global settings and toggle 'Apply Linux printing fix', as well as change 'Preview uses Internet Explorer version' to 8.
 
 ## Using Mono
 Note: Mono support in Chummer5a has been mostly abandoned. Do not expect Chummer5a to function properly under Mono.
