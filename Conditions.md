@@ -125,9 +125,13 @@ None.
 None.
 
 #### Example
-
+Checks that the character has a total of 5 STR, including bonuses from augmentation bonuses such as cyberware.
 ```XML
-<attribute><name>MAG</name><total>1</total></attribute>
+<attribute><name>STR</name><total>5</total></attribute>
+```
+Checks that the character has 5 STR before any bonuses are applied.
+```XML
+<attribute><name>MAG</name><total>5</total><natural /></attribute>
 ```
 
 ### attributetotal
