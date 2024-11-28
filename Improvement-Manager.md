@@ -39,6 +39,13 @@ Contents
 -   [Limitations](#Limitations_2)
 -   [Example](#Example_2)
 
+[addware](#addware)
+
+-   [Attributes](#Attributes_2)
+-   [Elements](#Elements_2)
+-   [Limitations](#Limitations_2)
+-   [Example](#Example_2)
+
 [adeptlinguistics](#adeptlinguistics)
 
 -   [Attributes](#Attributes_3)
@@ -710,6 +717,38 @@ The following example adds the Alter Ballistics spell to a character with the al
 ```XML
 <bonus>
   <addspell alchemical="True">Alter Ballistics</addspell>
+</bonus>
+```
+
+### addware
+
+Adds Cyberware (or Bioware) to the character.
+
+##### Attributes
+
+None.
+
+##### Elements
+
+**type** String. Optional. If present and set to 'bioware', the ware will be of type Bioware, searching bioware.xml for the relevant object.
+**rating** Integer. If present, sets the ware's Rating.
+**grade** String. Sets the Grade of the ware to the provided value. Note that this does not respect effects that alter or limit available grades. Whatever grade is provided is what will be selected. 
+
+##### Limitations
+
+None.
+
+##### Example
+
+The following example adds the Busted Ware cyberware with the None cyberware grade.  
+
+```XML
+<bonus>
+  <addware>
+    <name>Busted Ware</name>
+    <grade>None</grade>
+    <type>Cyberware</type>
+  </addware>
 </bonus>
 ```
 
