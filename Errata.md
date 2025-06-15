@@ -1,5 +1,7 @@
-Page Creation Notes: Deprecated wording is to be placed in _italics_. Updated wording is to be put in **bold**.  
-**Unofortunately ALL the links below are are broken or had the URL re-registered, including for scams. This page might be one of the few places these corrections and information still archived**
+Page Creation Notes: Deprecated wording is to be placed in _italics_. Updated wording is to be put in **bold**. 
+ 
+**Unofortunately ALL the links below are broken or had the URL re-registered, including for scams. This page might be one of the few places these corrections and information still archived**
+
 Errata thread master post: https://forums.shadowruntabletop.com/index.php?topic=24594.0
 Errata pdf's list on critical glitch: http://criticalglitch.com/?page_id=563
 
