@@ -21,8 +21,10 @@ $ sudo dnf install winetricks-20180603-1.fc28.noarch
 2. Create the wine prefix. If you want a custom wine prefix also add WINEPREFIX="/dir/to/prefix", which is generally good practice. You'll also need to add it to all the other commands being run. If this is the first time using wine there will be a handful of popups that show, click install on them. Once winecfg shows up go to 'Libraries', and add override for the mshtml (native) library.
 
 ```
-$ WINEARCH=win32 winecfg
+$ WINEARCH=win32 [WINEPREFIX="/dir/to/prefix"] winecfg
 ```
+
+(In an upcoming wine version all 32bit programs need to be ran through a 64bit profile through wow64 mode. In that case you can ignore the [WINEARCH=win32] in the above command. In general you can ignore this comment unless you get an error message about wow64 mode.)
 
 3. Install all the dependencies for Chummer. There might be a specific font that's needed instead of allfonts, allfonts is provided in case a change happens resulting in different fonts being loaded that currently aren't used. Due to a recent update in WINE the original implementation of gecko and internet explorer 11 does not seem to work to preview the character sheet, because of this it is recommended to install internet explorer 8 as a workaround.
 
