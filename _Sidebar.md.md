@@ -1,3 +1,3 @@
 **Getting Started**
 
-[[Contributing to Chummer5a]]
+\[\[Contributing to Chummer5a]]

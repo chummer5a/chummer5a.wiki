@@ -1,8 +1,9 @@
-Chummer uses a common Requirements system for almost all objects stored in the data XMLs. This system uses a combination of [**forbidden**](#forbidden) and [**required**](#required) XML elements that compare properties of the current character or parent object against a desired state (for example, is the current character a Troll, or do they have the Adept quality). Values are returned as a boolean, with Required nodes expecting a true result and Forbidden expecting false to either allow or prohibit the object from being added. 
+Chummer uses a common Requirements system for almost all objects stored in the data XMLs. This system uses a combination of [**forbidden**](#forbidden) and [**required**](#required) XML elements that compare properties of the current character or parent object against a desired state (for example, is the current character a Troll, or do they have the Adept quality). Values are returned as a boolean, with Required nodes expecting a true result and Forbidden expecting false to either allow or prohibit the object from being added.
 
 When designing custom data files it is critical to note that items that are exclusive of each other MUST have a required/forbidden node referencing each other. If this is not done and one object forbids another, if that object is later added no error will be generated. For example, the Astral Beacon and Astral Chameleon qualities each have a forbidden node that references each other; if one of these were not present it would be possible to purchase the quality with the forbidden entry, then the quality that does not.
 
 ## <a id="forbidden"></a>forbidden Node
+
     <forbidden>
        <allof />
        <oneof />
@@ -11,6 +12,7 @@ When designing custom data files it is critical to note that items that are excl
        <weapondetails />
        <weaponmountdetails />
     </forbidden>
+
 **allof** (optional): all of the requirements listed in this node must be met in order for the object to NOT be available for selection. If at least one condition is not met, the object will be made available. See [**allof** Node](#requiredspecific "allof Node") for more information.
 
 **oneof** (optional): If at least one of the requirements listed in this node is met the object will NOT be available for selection. See [**conditions** Node](#conditions "conditions Node") for more information.
@@ -24,6 +26,7 @@ When designing custom data files it is critical to note that items that are excl
 **weaponmountdetails** (optional): If at least one of the requirements listed in this node is met the object will NOT be available for selection. See [**weaponmountdetails** Node](#weaponmountdetails "weaponmountdetails Node") for more information.
 
 ## <a id="required"></a>required Node
+
     <required>
        <allof />
        <oneof />
@@ -32,6 +35,7 @@ When designing custom data files it is critical to note that items that are excl
        <weapondetails />
        <weaponmountdetails />
     </required>
+
 **allof** (optional): all of the requirements listed in this node must be met in order for the object to be available for selection. See [**conditions** Node](#conditions "conditions Node") for more information.
 
 **oneof** (optional): at least one of the requirements listed in this node must be met in order for the object to be available for selection. See [**conditions** Node](#conditions "conditions Node") for more information.
@@ -45,14 +49,17 @@ When designing custom data files it is critical to note that items that are excl
 **weaponmountdetails** (optional): at least one of the requirements listed in this node must be met in order for the object to be available for selection. See [**weaponmountdetails** Node](#weaponmountdetails "weaponmountdetails Node") for more information.
 
 ## <a id="conditions"></a> conditions Nodes
+
 ### accessory
 
 Checks for the presence of an accessory on the intended parent.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -70,9 +77,11 @@ Only valid on objects that can be attached to a Weapon. 
 Checks for the presence of an armormod on any of the character's Armor.
 
 #### Attributes
+
 **sameparent** Boolean. If present, requires that the armormod be attached to the same piece of armor as the intended parent. If specified and there is no parent will return false.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -87,12 +96,14 @@ None.
 
 ### art
 
-Checks for the presence of a High Art (Street Grimoire). Typically used for metamagics. If the setting "Ignore Art Requirements" is enabled, this will always return true. 
+Checks for the presence of a High Art (Street Grimoire). Typically used for metamagics. If the setting "Ignore Art Requirements" is enabled, this will always return true.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -110,13 +121,14 @@ None.
 Check a named character attribute (ie BOD) for values. Can be used to check for enabled Special attributes by using (MAG/MAGAdept/RES/DEP) and a total value of 1.
 
 #### Attributes
+
 None.
 
 #### Elements
 
 **name** Shortform name of the attribute to investigate, typically first three letters in English uppercase.
 
-**total** The attributes Total Value (including augmentations & improvements) must match or exceed this value. 
+**total** The attributes Total Value (including augmentations & improvements) must match or exceed this value.
 
 **natural**  If present, the attribute's natural value (Metatype base + Karma + Priority points, if any) must match or exceed this value. Takes priority over Total.
 
@@ -125,11 +137,15 @@ None.
 None.
 
 #### Example
+
 Checks that the character has a total of 5 STR, including bonuses from augmentation bonuses such as cyberware.
+
 ```XML
 <attribute><name>STR</name><total>5</total></attribute>
 ```
+
 Checks that the character has 5 STR before any bonuses are applied.
+
 ```XML
 <attribute><name>MAG</name><total>5</total><natural /></attribute>
 ```
@@ -139,11 +155,12 @@ Checks that the character has 5 STR before any bonuses are applied.
 Checks multiple character attributes for a combined total value.
 
 #### Attributes
+
 None.
 
 #### Elements
 
-**attributes** String representation of an XPath operation. Character attributes should be wrapped in braces to be replaced with their value, which then forms a mathematical operation. Valid values for replacement are {ATT}. {ATTBase},{ATTUnaug}, where {ATT} returns the  TotalValue (metatype + karma + improvement values), {AttUnaug} returns Value (metatype + karma) and {ATTBase} returns  the peiority points spent on the attribute. 
+**attributes** String representation of an XPath operation. Character attributes should be wrapped in braces to be replaced with their value, which then forms a mathematical operation. Valid values for replacement are {ATT}. {ATTBase},{ATTUnaug}, where {ATT} returns the  TotalValue (metatype + karma + improvement values), {AttUnaug} returns Value (metatype + karma) and {ATTBase} returns  the peiority points spent on the attribute.
 
 **val**  The return value of the Xpath operation must match or exceed this value.
 
@@ -162,9 +179,11 @@ None.
 Checks that the character's total earned karma (including spent) meets or exceeds the requested value.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -182,9 +201,11 @@ None.
 Checks that the character possesses the requested Critter Power.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -208,6 +229,7 @@ Checks for the presence of one or more bioware items with a name that exactly ma
 **select** If specified, checks the 'Extra' value of the Bioware for a specified string; bioware without a matching name and Extra will not count towards the total.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -231,6 +253,7 @@ Checks for the presence of one or more bioware items on the current character th
 **select** If specified, checks the 'Extra' value of the Bioware for a specified string; bioware without a matching name and Extra will not count towards the total.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -254,6 +277,7 @@ Checks for the presence of one or more cyberware items with a name that exactly 
 **select** If specified, checks the 'Extra' value of the cyberware for a specified string; cyberware without a matching name and Extra will not count towards the total.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -277,6 +301,7 @@ Checks for the presence of one or more cyberware items on the current character 
 **select** If specified, checks the 'Extra' value of the cyberware for a specified string; cyberware without a matching name and Extra will not count towards the total.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -294,9 +319,11 @@ None.
 Checks that the character's damageresistance pool (BOD + DamageResistance improvements) meets or exceeds the requested value.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -314,9 +341,11 @@ None.
 Checks that the character has the Depth attribute enabled.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -334,14 +363,16 @@ None.
 Checks that the character an Essence value that meets or exceeds the requested value. If the value is prefixed with a "-" then the value must be below the listed value instead.
 
 #### Attributes
+
 **grade** Comma-separated list of Grade names. If specified, the Essence loss must have come from specific Grades of cyberware/bioware.
 
 #### Elements
+
 None.
 
 #### Limitations
 
-Note that there is no separation between bioware and cyberware for this check. 
+Note that there is no separation between bioware and cyberware for this check.
 
 #### Example
 
@@ -354,14 +385,16 @@ Note that there is no separation between bioware and cyberware for this check.
 Checks for the presence of a given gameplay option, such as Prime Runner.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
 
-This checks for an exact match against the name of the Settings file, so custom data changes that want to use existing qualities will need to use the amend system to alter this setting for base data. 
+This checks for an exact match against the name of the Settings file, so custom data changes that want to use existing qualities will need to use the amend system to alter this setting for base data.
 
 #### Example
 
@@ -371,7 +404,7 @@ This checks for an exact match against the name of the Settings file, so custom 
 
 ### gear
 
-Checks for the presence of a given piece of named Gear on the current character. 
+Checks for the presence of a given piece of named Gear on the current character.
 
 #### Attributes
 
@@ -382,6 +415,7 @@ Checks for the presence of a given piece of named Gear on the current character.
 **maxrating** The gear must have a rating that is less than or equal to this value
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -399,9 +433,11 @@ Only one attribute can be used
 Acts in a similar fashion to allof; any other element can be added to this node as a child. When evaluating this node, it will return true if ALL elements below it are true, and false if at least one element fails. This allows for having a 'one of' selector that actually requires one of two or more sets of options
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -416,12 +452,14 @@ None.
 
 ### grouponeof
 
-Acts in a similar fashion to oneof; any other element can be added to this node as a child. When evaluating this node, it will return true if ANY elements below it are true, and false if all elements fail. This allows for having an 'all of' selector that actually requires multple sets with different optional choices. 
+Acts in a similar fashion to oneof; any other element can be added to this node as a child. When evaluating this node, it will return true if ANY elements below it are true, and false if all elements fail. This allows for having an 'all of' selector that actually requires multple sets with different optional choices.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -439,9 +477,11 @@ None.
 Checks that the character's Initiate Grade is equal to or higher than the provided value.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -459,9 +499,11 @@ None.
 Checks that the character has the Magic attribute enabled.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -476,12 +518,14 @@ None.
 
 ### martialart
 
-Checks that the character has Martial Art with a name that matches the provided text. 
+Checks that the character has Martial Art with a name that matches the provided text.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -496,12 +540,14 @@ None.
 
 ### martialtechnique
 
-Checks that the character has any Martial Art Technique with a name that matches the provided text. 
+Checks that the character has any Martial Art Technique with a name that matches the provided text.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -516,12 +562,14 @@ None.
 
 ### metamagic
 
-Checks for the presence of any metamagic with a name that matches the provided text. 
+Checks for the presence of any metamagic with a name that matches the provided text.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -539,9 +587,11 @@ None.
 Checks for the presence of a Metamagic or Art that matches the provided text.  If the setting Ignore Art Requirements is NOT enabled, it will first check for an Art with this name, then a metamagic with that name, returning false is neither is true.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -559,9 +609,11 @@ None.
 Checks whether the character's Metatype is a match for the provided text.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -579,9 +631,11 @@ None.
 Checks whether the character's Metatype Category (ie metasapient) is a match for the provided text.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -599,9 +653,11 @@ None.
 Checks whether the character's Metavariant is a match for the provided text. None can be used to check whether the character is a metavariant or not.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -619,9 +675,11 @@ None.
 Checks whether the character's current Nuyen total is equal to or greather than the provided text.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -639,9 +697,11 @@ None.
 Checks whether the character's build method uses a priority table or point buy.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -659,9 +719,11 @@ None.
 Checks for the presence of an Adept Power with the provided text as its Name.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -679,9 +741,11 @@ None.
 Checks for the presence of an AI Program with the provided text as its Name.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -699,9 +763,11 @@ None.
 Checks for the presence of a Quality with the provided text as its Name.
 
 #### Attributes
+
 **extra** If present, the quality must also possess the same 'Extra' value.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -719,9 +785,11 @@ None.
 Checks that the character has the Resonance attribute enabled.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -739,6 +807,7 @@ None.
 Checks whether the character has a given Skill, usually with a given Rating or Specialisation.
 
 #### Attributes
+
 None.
 
 #### Elements
@@ -766,6 +835,7 @@ None.
 Checks if the total combined Ratings of Skill Groups add up to a particular total.
 
 #### Attributes
+
 None.
 
 #### Elements
@@ -789,6 +859,7 @@ None.
 Checks if the total combined Ratings of Skills add up to a particular total.
 
 #### Attributes
+
 None.
 
 #### Elements
@@ -814,9 +885,11 @@ None.
 Checks for weapon accessories and underbarrel weapons on the current character's weapons that count towards the 'Special Modification' limit.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -834,9 +907,11 @@ None.
 Checks for the presence of a Spell with the provided text as its Name.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -854,6 +929,7 @@ None.
 Checks for a specified number of Spells from the listed Category.
 
 #### Attributes
+
 None.
 
 #### Elements
@@ -877,6 +953,7 @@ None.
 Checks for a specified number of Spells with the listed Descriptor.
 
 #### Attributes
+
 None.
 
 #### Elements
@@ -900,9 +977,11 @@ None.
 Checks whether the character's Street Cred is higher than their Notoriety.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -920,9 +999,11 @@ None.
 Checks that the character's Submersion Grade is equal to or higher than the provided value.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -940,9 +1021,11 @@ None.
 Checks whether the character's Tradition Name matches the requested text.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -960,9 +1043,11 @@ None.
 Checks whether the form that the character's Tradition (if any) provides the requested spirit form (Possession, Materialization, etc.)
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations
@@ -977,12 +1062,14 @@ None.
 
 ### weapon
 
-Checks whether the character has a specific named Weapon. 
+Checks whether the character has a specific named Weapon.
 
 #### Attributes
+
 None.
 
 #### Elements
+
 None.
 
 #### Limitations

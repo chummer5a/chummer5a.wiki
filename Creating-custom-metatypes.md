@@ -1,6 +1,7 @@
-Creating a custom metatype requires that a custom_metatypes.xml file be created; to support Priority or Sum to Ten build methods, you will also be required to make an amend_priorities.xml file. 
+Creating a custom metatype requires that a custom\_metatypes.xml file be created; to support Priority or Sum to Ten build methods, you will also be required to make an amend\_priorities.xml file.
 
-# custom_metatypes.xml example
+# custom\_metatypes.xml example
+
 ```xml
 <chummer>
   <categories>
@@ -121,7 +122,9 @@ Creating a custom metatype requires that a custom_metatypes.xml file be created;
   </metatypes>
 </chummer>
 ```
-#amend_priorities.xml example
+
+\#amend\_priorities.xml example
+
 ```xml
 <chummer>
   <priorities>

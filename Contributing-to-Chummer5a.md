@@ -4,12 +4,12 @@ Even if you do not have the time and/or skills to contribute to Chummer5a in any
 
 You can submit bugs and crashes to [Chummer5a's GitHub issues page](https://github.com/chummer5a/chummer5a/issues), which can also be quickly visited from within the Chummer5a program through `Help > Issue Tracker`. To make sure bugs and crashes are fixed quickly, here are additional steps you can take:
 
-* Make sure that you write specifically about the bug you experienced, not about any guesswork you did afterwards. Jumping to conclusions or following faulty assumptions can very easily lead us devs astray, so unless you can specifically point to a section of the source code that is at fault, only report what you can see. For example, if a value is not what it should be, that is what you should report as a bug, not any guesses or assumptions of why you think that value would not be what it should be.
-* Make sure that you are using the latest version of Chummer5a, either on [the stable branch](https://github.com/chummer5a/chummer5a/releases/latest) or [the nightly branch](https://github.com/chummer5a/chummer5a/releases). It's possible that the bug/crash you encountered has already been fixed, you just haven't been using the fixed version of the program.
-* If you encounter the bug/crash in the latest stable version of Chummer5a, make sure that it is still present when using [the latest nightly version](https://github.com/chummer5a/chummer5a/releases). It's possible that the bug/crash you encountered has already been fixed, but the fix has not been pushed to a stable release.
-* Make sure you describe the exact steps you took to encounter the bug/crash, and that the bug/crash can be reliably replicated just by following those steps.
-* If you only encounter the bug/crash with a particular character file, make sure you upload the character's .chum5 save.
-* If your operating system's language is not US English, please make note of this. Some bugs/crashes are related to mishandling of number separators (thousands separators, decimal symbol), so this information could help clue us in.
+*   Make sure that you write specifically about the bug you experienced, not about any guesswork you did afterwards. Jumping to conclusions or following faulty assumptions can very easily lead us devs astray, so unless you can specifically point to a section of the source code that is at fault, only report what you can see. For example, if a value is not what it should be, that is what you should report as a bug, not any guesses or assumptions of why you think that value would not be what it should be.
+*   Make sure that you are using the latest version of Chummer5a, either on [the stable branch](https://github.com/chummer5a/chummer5a/releases/latest) or [the nightly branch](https://github.com/chummer5a/chummer5a/releases). It's possible that the bug/crash you encountered has already been fixed, you just haven't been using the fixed version of the program.
+*   If you encounter the bug/crash in the latest stable version of Chummer5a, make sure that it is still present when using [the latest nightly version](https://github.com/chummer5a/chummer5a/releases). It's possible that the bug/crash you encountered has already been fixed, but the fix has not been pushed to a stable release.
+*   Make sure you describe the exact steps you took to encounter the bug/crash, and that the bug/crash can be reliably replicated just by following those steps.
+*   If you only encounter the bug/crash with a particular character file, make sure you upload the character's .chum5 save.
+*   If your operating system's language is not US English, please make note of this. Some bugs/crashes are related to mishandling of number separators (thousands separators, decimal symbol), so this information could help clue us in.
 
 # Getting Started: Git, Pull Requests, and EditorConfig
 
@@ -24,20 +24,23 @@ Chummer5a uses an [EditorConfig](http://editorconfig.org/) file to maintain text
 # Adding and Correcting Base Data Content
 
 Additional Tools Required:
-* An XML Editor of your choice. A bare-bones text editor like Notepad can do the trick, but you will probably want to use something more geared towards editing XML files, e.g. [Notepad++](https://notepad-plus-plus.org/), to help you out.
+
+*   An XML Editor of your choice. A bare-bones text editor like Notepad can do the trick, but you will probably want to use something more geared towards editing XML files, e.g. [Notepad++](https://notepad-plus-plus.org/), to help you out.
 
 Data in Chummer5a are stored as XML files that are loaded and parsed when the program is run. If something has an incorrect cost, statblock, or effect, then chances are high that this can be fixed just by modifying data files.
 
 All of Chummer5a's base data files are stored in the `[repository]\Chummer\data` directory as .xml files, each named for the type of data they contain. You should be able to familiarize yourself with how each type of data is constructed by looking at existing entries, but if you are having trouble, this wiki should contain explanations for each data type.
 
 If you are adding new entries to a data file, not just changing existing entries, then you should make sure of two things:
-1. There are some XML nodes that must be specified for each data type. Exploring the .xsd XML schema file corresponding to a given data type should tell you what nodes are absolutely necessary (they will have the `minOccurs` attribute set to something other than `0`); .xsd files can usually be opened and explored with the same text editor used to modify .xml files. For the most part though, if you start with a copy of an existing entry and don't delete any nodes, you should be fine. While .xsd files can be out-of-date in certain cases, they can be relied upon 100% of the time if you are just checking which nodes are mandatory and which are optional.
-2. If the data type has an `id` node, then you must fill it with a GUID that is unique from all other entries'. GUIDs can be automatically generated using programs that are tooled to generate them, e.g. Visual Studio, or using websites built for generating GUIDs, like [this one](https://guidgenerator.com/).
+
+1.  There are some XML nodes that must be specified for each data type. Exploring the .xsd XML schema file corresponding to a given data type should tell you what nodes are absolutely necessary (they will have the `minOccurs` attribute set to something other than `0`); .xsd files can usually be opened and explored with the same text editor used to modify .xml files. For the most part though, if you start with a copy of an existing entry and don't delete any nodes, you should be fine. While .xsd files can be out-of-date in certain cases, they can be relied upon 100% of the time if you are just checking which nodes are mandatory and which are optional.
+2.  If the data type has an `id` node, then you must fill it with a GUID that is unique from all other entries'. GUIDs can be automatically generated using programs that are tooled to generate them, e.g. Visual Studio, or using websites built for generating GUIDs, like [this one](https://guidgenerator.com/).
 
 # Correcting Character Sheets
 
 Additional Tools Required:
-* An XSL/XSLT Editor of your choice. A bare-bones text editor like Notepad can do the trick, but you will probably want to use something more geared towards editing XSL/XSLT files, e.g. [Notepad++](https://notepad-plus-plus.org/), to help you out.
+
+*   An XSL/XSLT Editor of your choice. A bare-bones text editor like Notepad can do the trick, but you will probably want to use something more geared towards editing XSL/XSLT files, e.g. [Notepad++](https://notepad-plus-plus.org/), to help you out.
 
 Character sheets in Chummer5a are CSS- and Javascript-enriched HTML files built on-the-fly using XSL and XSL templates. If a character sheet isn't displaying some information correctly, or there is some undesirable element of a character sheet, then chances are high that this can be fixed by modifying the .xsl and .xslt files responsible for constructing character sheets.
 
@@ -50,8 +53,9 @@ If you want a complete list of all the variables printed with a character, pleas
 # Correcting and Enhancing Existing Graphics
 
 Additional Tools Required:
-* An image manipulation tool that is able to export into .png and/or .ico file formats.
-* Optional: a tool for converting images into Base64 strings.
+
+*   An image manipulation tool that is able to export into .png and/or .ico file formats.
+*   Optional: a tool for converting images into Base64 strings.
 
 Chummer5a does not currently use a lot of custom graphical assets. All current assets are located in the `[repository]\Chummer\icons` and the `[repository]\Chummer\Resources` directories as .png files, and the `[repository]\Chummer\chummer.ico` file is used as the program's icon. Chummer5a uses nothing but built-in font types.
 
@@ -60,7 +64,8 @@ If you want to add images to a character sheet, the image must first be converte
 # Correcting Translations/Localizations
 
 Additional Tools Required:
-* An XSL/XSLT and XML Editor of your choice. A bare-bones text editor like Notepad can do the trick, but you will probably want to use something more geared towards editing XSL/XSLT and XML files, e.g. [Notepad++](https://notepad-plus-plus.org/), to help you out.
+
+*   An XSL/XSLT and XML Editor of your choice. A bare-bones text editor like Notepad can do the trick, but you will probably want to use something more geared towards editing XSL/XSLT and XML files, e.g. [Notepad++](https://notepad-plus-plus.org/), to help you out.
 
 Localizations in Chummer5a are split into two components: translations for the program itself and translations for character sheets.
 
@@ -73,7 +78,8 @@ Note that adding new character sheets to sheets.xml is not enough to actually ad
 # Correcting Chummer5a Code
 
 Additional Tools Required:
-* A C# Editor of your choice. A bare-bones text editor like Notepad can do the trick, as can something richer like [Notepad++](https://notepad-plus-plus.org/), but it is highly recommended that you use some version of Visual Studio instead, as that will let you graphically interact with Chummer5a's forms and make sure any new code compiles correctly. [The latest version of Visual Studio Community](https://www.visualstudio.com/vs/community/) can be always be downloaded for free and used on a Windows-based system, but if you have licenses for Visual Studio Professional and/or Enterprise, those will work as well.
+
+*   A C# Editor of your choice. A bare-bones text editor like Notepad can do the trick, as can something richer like [Notepad++](https://notepad-plus-plus.org/), but it is highly recommended that you use some version of Visual Studio instead, as that will let you graphically interact with Chummer5a's forms and make sure any new code compiles correctly. [The latest version of Visual Studio Community](https://www.visualstudio.com/vs/community/) can be always be downloaded for free and used on a Windows-based system, but if you have licenses for Visual Studio Professional and/or Enterprise, those will work as well.
 
 The bulk of Chummer5a is written in C# using libraries included in .NET v4.5 and later. The current UI is built on top of the older WinForms platform. A conversion to the newer WPF platform is being talked about (current ETA: the current year in Shadowrun 5e). Conversions to more multi-platform bases like Xamarin may be possible, but they are even less likely to happen than a conversion to WPF. Chummer5a is currently almost completely single-threaded, mainly because its performance bottlenecks tend to all revolve around WinForms code, and one of WinForms' limitations is that it cannot handle multi-threaded code in a way that actually speeds it up.
 
@@ -84,7 +90,8 @@ Do not forget to run all T4 macros before compiling Chummer5a. If using Visual S
 # Adding New Files
 
 Additional Tools Required:
-* A tool that can edit .csproj files. A bare-bones text editor like Notepad can do the trick, as can something richer like [Notepad++](https://notepad-plus-plus.org/), but it is highly recommended that you use some version of Visual Studio instead. [The latest version of Visual Studio Community](https://www.visualstudio.com/vs/community/) can be always be downloaded for free and used on a Windows-based system, but if you have licenses for Visual Studio Professional and/or Enterprise, those will work as well.
+
+*   A tool that can edit .csproj files. A bare-bones text editor like Notepad can do the trick, as can something richer like [Notepad++](https://notepad-plus-plus.org/), but it is highly recommended that you use some version of Visual Studio instead. [The latest version of Visual Studio Community](https://www.visualstudio.com/vs/community/) can be always be downloaded for free and used on a Windows-based system, but if you have licenses for Visual Studio Professional and/or Enterprise, those will work as well.
 
 If you wish to add new files to Chummer5a, whether they be new data files, new localizations, new character sheets, or new graphical assets, you will need to also add references to those files in Chummer5a's Visual Studio project file and make sure they are copied when the Chummer5a project is built.
 

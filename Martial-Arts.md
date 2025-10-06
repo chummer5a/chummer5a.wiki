@@ -1,4 +1,5 @@
 Structure
+
 ```xml
 <chummer>
    <martialarts>
@@ -15,6 +16,7 @@ Structure
 [technique](#technique) nodes describes the different Techniques available to be taken by Martial Arts.
 
 ## martialart Node
+
 ```xml
 <martialart>
    <id />
@@ -37,7 +39,7 @@ Structure
 
 **name** (required): the name of the Martial Art.
 
-**isquality** (optional): the martial art _only_ comes from the addmartialart improvement type. Used to hide the martial art from selection and prevent it from being removed independently of the object that provided it.
+**isquality** (optional): the martial art *only* comes from the addmartialart improvement type. Used to hide the martial art from selection and prevent it from being removed independently of the object that provided it.
 
 **cost** (optional): the Karma cost of the martial art.
 
@@ -47,9 +49,9 @@ Structure
 
 **bonus** (optional): a bonus node that describes any bonuses this entry grants. See [Improvement Manager](Improvement-Manager "Improvement Manager") for more information.
 
-**alltechniques** (optional): Whether the art should have all techniques available to it. 
+**alltechniques** (optional): Whether the art should have all techniques available to it.
 
-**techniques** (optional): List of techniques that are available to be added to the character when this martial art is present. See  [techniques](#techniques) Node for further details. 
+**techniques** (optional): List of techniques that are available to be added to the character when this martial art is present. See  [techniques](#techniques) Node for further details.
 
 **notes** (optional): Descriptive text that will be added to the Martial Art.
 
@@ -64,6 +66,7 @@ Structure
 **notes** (optional): Descriptive text that will be added to the Martial Art.
 
 ## techniques Node
+
 ```xml
 <technique>
    <name />
@@ -73,6 +76,7 @@ Structure
 **name** (required): the name of the Martial Art Technique that will be available to add to the character.
 
 ## technique Node
+
 ```xml
 <technique>
    <id />
@@ -87,6 +91,7 @@ Structure
    <notes />
 </technique>
 ```
+
 **id** (required): a unique identifier (GUID) for the Martial Art Technique.
 
 **name** (required): the name of the Maneuver.

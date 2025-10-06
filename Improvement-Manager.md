@@ -1,6 +1,6 @@
 A significant amount of Chummer's power comes from the Improvement Manager. The Improvement Manager gathers all of the bonuses that can be applied to any aspect of a character into a single place. These bonuses can be both positive and negative. When the character looks at any aspect of itself, it considers its base value and all of its bonuses that are present in the Improvement Manager to come up with a final number. Most of the data files can affect the character via the Improvement Manager by including a `<bonus>` node.
 
-Multiple bonuses can be specified in a single `<bonus>` node. For example, to improve a character's Impact Armor by 2 and their Infiltration Skill by 1, the following code would be used. 
+Multiple bonuses can be specified in a single `<bonus>` node. For example, to improve a character's Impact Armor by 2 and their Infiltration Skill by 1, the following code would be used.
 
 ```XML
 <bonus>
@@ -619,8 +619,7 @@ Contents
 
 --->
 
-Improvements
-------------
+## Improvements
 
 The following is a list of all of the Improvements supported by the Improvement Manager. Each defines their use, possible attributes, element names, limitations, and examples. When the item creating an Improvement has a Rating (such as Cyberware and Bioware), numeric values can be replaced with "Rating". When this is used, the Improvement Manager replaces "Rating" with the source item's current Rating value.
 
@@ -642,7 +641,7 @@ None.
 
 ##### Example
 
-The following example adds the Adapsin special flag to the character. 
+The following example adds the Adapsin special flag to the character.
 
 ```XML
 <bonus> 
@@ -676,7 +675,7 @@ None.
 
 ##### Example
 
-The following example adds the Magic Special Attribute to a character with a minimum and start value of 1, maximum value and maximum augmented value of 6. 
+The following example adds the Magic Special Attribute to a character with a minimum and start value of 1, maximum value and maximum augmented value of 6.
 
 ```XML
 <bonus>
@@ -696,11 +695,11 @@ Adds a Spell to the character. The character will still need to be magic-enabled
 
 ##### Attributes
 
-**alchemical** Boolean. If present, sets the spell's Alchemical state. 
+**alchemical** Boolean. If present, sets the spell's Alchemical state.
 **extended** Boolean. If present, sets the spell's Extended state.
-**limited** Boolean. If present, sets the spell's Limited state. 
-**select** String. If present, appends the "select" value to the spell. Typically used to indicate a specific target or element for spells. 
-**usesunarmed** Boolean. If present, sets the spell's UsesUnarmed property. This causes the spell's active skill to be calculated using the Unarmed Combat skill of the character instead of the Spellcasting skill. 
+**limited** Boolean. If present, sets the spell's Limited state.
+**select** String. If present, appends the "select" value to the spell. Typically used to indicate a specific target or element for spells.
+**usesunarmed** Boolean. If present, sets the spell's UsesUnarmed property. This causes the spell's active skill to be calculated using the Unarmed Combat skill of the character instead of the Spellcasting skill.
 
 ##### Elements
 
@@ -712,7 +711,7 @@ None.
 
 ##### Example
 
-The following example adds the Alter Ballistics spell to a character with the alchemical flag set to true, which will set it as an alchemical preparation. 
+The following example adds the Alter Ballistics spell to a character with the alchemical flag set to true, which will set it as an alchemical preparation.
 
 ```XML
 <bonus>
@@ -732,7 +731,7 @@ None.
 
 **type** String. Optional. If present and set to 'bioware', the ware will be of type Bioware, searching bioware.xml for the relevant object.
 **rating** Integer. If present, sets the ware's Rating.
-**grade** String. Sets the Grade of the ware to the provided value. Note that this does not respect effects that alter or limit available grades. Whatever grade is provided is what will be selected. 
+**grade** String. Sets the Grade of the ware to the provided value. Note that this does not respect effects that alter or limit available grades. Whatever grade is provided is what will be selected.
 
 ##### Limitations
 
@@ -740,7 +739,7 @@ None.
 
 ##### Example
 
-The following example adds the Busted Ware cyberware with the None cyberware grade.  
+The following example adds the Busted Ware cyberware with the None cyberware grade.
 
 ```XML
 <bonus>
@@ -770,7 +769,8 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example marks the character as having the Linguistics Adept Power. 
+The following example marks the character as having the Linguistics Adept Power.
+
 ```XML
 <bonus>
   <adeptlinguistics />
@@ -795,7 +795,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example grants an Adept/Mystic Adept 1 additional Power Point. 
+The following example grants an Adept/Mystic Adept 1 additional Power Point.
 
 ```XML
 <bonus>
@@ -821,7 +821,7 @@ None.
 
 ##### Example
 
-The following example adjusts a character's Ballistic and Impact Armor Ratings by 1. 
+The following example adjusts a character's Ballistic and Impact Armor Ratings by 1.
 
 ```XML
 <bonus>
@@ -847,7 +847,8 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example reduces the Armor Encumbrance penalty to AGI and REA by 2. 
+The following example reduces the Armor Encumbrance penalty to AGI and REA by 2.
+
 ```XML
 <bonus>
 <armorencumbrancepenalty>-2</armorencumbrancepenalty>
@@ -872,7 +873,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example reduces the Essence cost of Basic Bioware for the character to 90% of its original cost. 
+The following example reduces the Essence cost of Basic Bioware for the character to 90% of its original cost.
 
 ```XML
 <bonus>
@@ -898,7 +899,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example decreases a character's basic Lifestyle costs by 10%. 
+The following example decreases a character's basic Lifestyle costs by 10%.
 
 ```XML
 <bonus>
@@ -924,7 +925,8 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example reduces the Essence cost of Bioware for the character to 90% of its original cost. 
+The following example reduces the Essence cost of Bioware for the character to 90% of its original cost.
+
 ```XML
 <bonus>
 <biowareessmultiplier>90</biowareessmultiplier>
@@ -949,7 +951,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example lets the character discount items from their Black Market Positive Quality. 
+The following example lets the character discount items from their Black Market Positive Quality.
 
 ```XML
 <bonus>
@@ -975,7 +977,7 @@ None.
 
 ##### Example
 
-The following example lets a character have one additional Complex Form in Create Mode. 
+The following example lets a character have one additional Complex Form in Create Mode.
 
 ```XML
 <bonus>
@@ -1001,7 +1003,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's Composure by 1. 
+The following example increases a character's Composure by 1.
 
 ```XML
 <bonus>
@@ -1027,7 +1029,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example improves a character's Concealability by -2. 
+The following example improves a character's Concealability by -2.
 
 ```XML
 <bonus>
@@ -1059,7 +1061,7 @@ None.
 
 ##### Example
 
-The following example improves a character's Physical and Stun Condition Monitor by 2 and improves their Threshold by 1 (meaning the penalties appear every 4 boxes instead of 3). 
+The following example improves a character's Physical and Stun Condition Monitor by 2 and improves their Threshold by 1 (meaning the penalties appear every 4 boxes instead of 3).
 
 ```XML
 <bonus>
@@ -1089,7 +1091,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example reduces the Essence cost of Cyberware for the character to 90% of its original cost. 
+The following example reduces the Essence cost of Cyberware for the character to 90% of its original cost.
 
 ```XML
 <bonus>
@@ -1115,14 +1117,12 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example grants a character 2 addition dice on their Damage Resistance Tests. 
+The following example grants a character 2 addition dice on their Damage Resistance Tests.
 
-```
-XML
-bonus>
-<damageresistance>2</damageresistance>
-</bonus>
-```
+    XML
+    bonus>
+    <damageresistance>2</damageresistance>
+    </bonus>
 
 ### drainresist
 
@@ -1142,14 +1142,12 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example adds 2 dice to the character's Drain Resistance pool. 
+The following example adds 2 dice to the character's Drain Resistance pool.
 
-```
-XML
-bonus>
-<drainresist>2</drainresist>
-</bonus>
-```
+    XML
+    bonus>
+    <drainresist>2</drainresist>
+    </bonus>
 
 ### enabletab
 
@@ -1169,7 +1167,7 @@ This item can only be used once per bonus element. **initiation** should be used
 
 ##### Example
 
-The following example grants the character access to the Adept and Magician tabs. 
+The following example grants the character access to the Adept and Magician tabs.
 
 ```XML
 <bonus>
@@ -1198,7 +1196,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example adds 2 dice to the character's Fading Resistance pool. 
+The following example adds 2 dice to the character's Fading Resistance pool.
 
 ```XML
 <bonus>
@@ -1224,7 +1222,7 @@ None.
 
 ##### Example
 
-The following example improves a character's Fly Rate by 50%. 
+The following example improves a character's Fly Rate by 50%.
 
 ```XML
 <bonus>
@@ -1250,7 +1248,7 @@ None.
 
 ##### Example
 
-The following example gives a character a Fly Rate of 100 meters. 
+The following example gives a character a Fly Rate of 100 meters.
 
 ```XML
 <bonus>
@@ -1276,7 +1274,8 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example gives the character 10 BP worth of free Negative Qualities. 
+The following example gives the character 10 BP worth of free Negative Qualities.
+
 ```XML
 <bonus>
 <freenegativequalities>10</freenegativequalities>
@@ -1301,13 +1300,12 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example gives the character 10 BP worth of free Positive Qualities. 
-```
-XML
-bonus>
-<freepositivequalities>-10</freepositivequalities>
-</bonus>
-```
+The following example gives the character 10 BP worth of free Positive Qualities.
+
+    XML
+    bonus>
+    <freepositivequalities>-10</freepositivequalities>
+    </bonus>
 
 ### freespiritpowerpoints
 
@@ -1327,7 +1325,8 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example grants a Free Spirit 1 additional Power Point. 
+The following example grants a Free Spirit 1 additional Power Point.
+
 ```XML
 <bonus>
 <freespiritpowerpoints>1</freespiritpowerpoints>
@@ -1352,7 +1351,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example reduces the Nuyen cost of Genetech for the character to 50% of its original cost. 
+The following example reduces the Nuyen cost of Genetech for the character to 50% of its original cost.
 
 ```XML
 <bonus>
@@ -1378,7 +1377,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example removes all Physical Condition Monitor penalties from the character. 
+The following example removes all Physical Condition Monitor penalties from the character.
 
 ```XML
 <bonus>
@@ -1404,7 +1403,8 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example removes all Stun Condition Monitor penalties from the character. 
+The following example removes all Stun Condition Monitor penalties from the character.
+
 ```XML
 <bonus>
 <ignorecmpenaltystun />
@@ -1429,7 +1429,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example makes a character Infirm. 
+The following example makes a character Infirm.
 
 ```XML
 <bonus>
@@ -1455,7 +1455,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example grants a character 1 Initiate Grade. 
+The following example grants a character 1 Initiate Grade.
 
 ```XML
 <bonus>
@@ -1481,7 +1481,8 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's Initiative by 2. 
+The following example increases a character's Initiative by 2.
+
 ```XML
 <bonus>
 <initiative>2</initiative>
@@ -1506,7 +1507,8 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's number of Initiative Dice by 1. 
+The following example increases a character's number of Initiative Dice by 1.
+
 ```XML
 <bonus>
 <initiativepass>1</initiativepass>
@@ -1531,7 +1533,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's number of Initiative Dice by 1. 
+The following example increases a character's number of Initiative Dice by 1.
 
 ```XML
 <bonus>
@@ -1557,7 +1559,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's Judge Intentions by 1. 
+The following example increases a character's Judge Intentions by 1.
 
 ```XML
 <bonus>
@@ -1583,7 +1585,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example decreases a character's Lifestyle costs by 10%. 
+The following example decreases a character's Lifestyle costs by 10%.
 
 ```XML
 <bonus>
@@ -1609,7 +1611,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's Lift and Carry by 1. 
+The following example increases a character's Lift and Carry by 1.
 
 ```XML
 <bonus>
@@ -1643,7 +1645,7 @@ None.
 
 ##### Example
 
-The following example improves a Living Persona's Firewall and Response by 1 each. 
+The following example improves a Living Persona's Firewall and Response by 1 each.
 
 ```XML
 <bonus>
@@ -1672,7 +1674,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's Matrix Initiative by 4. 
+The following example increases a character's Matrix Initiative by 4.
 
 ```XML
 <bonus>
@@ -1698,7 +1700,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's number of Matrix Initiative Dice by 2. 
+The following example increases a character's number of Matrix Initiative Dice by 2.
 
 ```XML
 <bonus>
@@ -1724,7 +1726,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's number of Matrix Initiative Dice by 1. 
+The following example increases a character's number of Matrix Initiative Dice by 1.
 
 ```XML
 <bonus>
@@ -1750,7 +1752,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's Memory by 1. 
+The following example increases a character's Memory by 1.
 
 ```XML
 <bonus>
@@ -1776,14 +1778,13 @@ None.
 
 ##### Example
 
-The following example improves a character's Movement Rate by 50%. 
+The following example improves a character's Movement Rate by 50%.
 
 ```XML
 <bonus>
 <movementpercent>50</movementpercent>
 </bonus>
 ```
-
 
 ### movementpercent
 
@@ -1803,7 +1804,7 @@ None.
 
 ##### Example
 
-The following example improves a character's Movement Rate by 50%. 
+The following example improves a character's Movement Rate by 50%.
 
 ```XML
 <bonus>
@@ -1811,10 +1812,9 @@ The following example improves a character's Movement Rate by 50%.
 </bonus>
 ```
 
-
 ### naturalweapon
 
-Adds a 'natural' weapon to the character, as defined by the data in the improvement rather than weapons.xml. 
+Adds a 'natural' weapon to the character, as defined by the data in the improvement rather than weapons.xml.
 
 ##### Attributes
 
@@ -1824,12 +1824,13 @@ None.
 
 **name** Name of the weapon. If not specified, will use the name of the Improvement instead.
 **reach** Integer value of the weapons Reach stat. Required.
-**damage** String value of the weapon's Damage stat. If not provided, will be empty. 
-**ap** String value of the weapons AP stat. If not provided, will be empty. 
+**damage** String value of the weapon's Damage stat. If not provided, will be empty.
+**ap** String value of the weapons AP stat. If not provided, will be empty.
 **useskill** String value of the Skill that the weapon should use. If not specified will default to empty, which may cause it to use an unexpected skill such as Pistols.
-**accuracy** String value of the Accuracy of the weapon. If not provided, will be empty. 
-**source** String value of the Sourcebook. Defaults to SR5 if not provided. Note that this will ignore enabled-book status, as the weapon is provided directly rather than by querying the XML data. 
-**page** String value of the Page on which the weapon can be found in a sourcebook. Will default to 0. 
+**accuracy** String value of the Accuracy of the weapon. If not provided, will be empty.
+**source** String value of the Sourcebook. Defaults to SR5 if not provided. Note that this will ignore enabled-book status, as the weapon is provided directly rather than by querying the XML data.
+**page** String value of the Page on which the weapon can be found in a sourcebook. Will default to 0.
+
 ##### Limitations
 
 None.
@@ -1855,11 +1856,11 @@ The following example creates a natural weapon for a Falconine Shapeshifter.
 
 ### newspellkarmacost
 
-Adjust the cost of spells purchased with karma by the selected amount. 
+Adjust the cost of spells purchased with karma by the selected amount.
 
 ##### Attributes
 
-**type** If present, restricts the types of spells that are discounted. Currently permitted entries are Rituals, Enchantments, Preparations and Spells. 
+**type** If present, restricts the types of spells that are discounted. Currently permitted entries are Rituals, Enchantments, Preparations and Spells.
 
 ##### Elements
 
@@ -1871,7 +1872,7 @@ None.
 
 ##### Example
 
-The following example reduces the cost for Rituals by 1. 
+The following example reduces the cost for Rituals by 1.
 
 ```XML
 <bonus>
@@ -1897,7 +1898,7 @@ None.
 
 ##### Example
 
-The following example increases a character's Notoriety by 3. 
+The following example increases a character's Notoriety by 3.
 
 ```XML
 <bonus>
@@ -1911,7 +1912,7 @@ Adjusts the amount of Nuyen a character has by the amount specified. This can pu
 
 ##### Attributes
 
-**condition** Specifies a condition under which the Nuyen is used. Only "Stolen" is supported mechanically, see example. Other strings will not be displayed or have any effect.  
+**condition** Specifies a condition under which the Nuyen is used. Only "Stolen" is supported mechanically, see example. Other strings will not be displayed or have any effect.
 
 ##### Elements
 
@@ -1923,7 +1924,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example increases a character's Nuyen amount by 15000. 
+The following example increases a character's Nuyen amount by 15000.
 
 ```XML
 <bonus>
@@ -1931,13 +1932,14 @@ The following example increases a character's Nuyen amount by 15000.
 </bonus>
 ```
 
-The following example increases a character's Nuyen amount by 15000, specifying that the money may only be spent on goods flagged as Stolen. 
+The following example increases a character's Nuyen amount by 15000, specifying that the money may only be spent on goods flagged as Stolen.
 
 ```XML
 <bonus>
 <nuyenamt condition="Stolen">15000</nuyenamt>
 </bonus>
 ```
+
 ### nuyenmaxbp
 
 Adjusts the maximum number of Build Points that a character can spend on Nuyen during character creation.
@@ -1956,7 +1958,7 @@ This item can only be used once per bonus element and only applies to the charac
 
 ##### Example
 
-The following example increases the number of Build Points a character can spend on Nuyen by 10. 
+The following example increases the number of Build Points a character can spend on Nuyen by 10.
 
 ```XML
 <bonus>
@@ -1978,9 +1980,9 @@ None. The innertext of the node should be the numeric level value.
 
 ##### Limitations
 
-- Multiple quality levels from the same group will be resolved to the highest level only
-- The quality group must be defined in qualitylevels.xml
-- The level value must correspond to a valid level in the quality group
+*   Multiple quality levels from the same group will be resolved to the highest level only
+*   The quality group must be defined in qualitylevels.xml
+*   The level value must correspond to a valid level in the quality group
 
 ##### Example
 
@@ -1993,6 +1995,7 @@ The following example adds level 2 of the SINner quality group to a character.
 ```
 
 This would grant the "SINner (Criminal)" quality if the qualitylevels.xml defines:
+
 ```xml
 <qualitygroup>
   <name>SINner</name>
@@ -2039,7 +2042,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example grants a character access to Quickening. 
+The following example grants a character access to Quickening.
 
 ```XML
 <bonus>
@@ -2065,7 +2068,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example extends a character's Reach by 1. 
+The following example extends a character's Reach by 1.
 
 ```XML
 <bonus>
@@ -2091,7 +2094,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example lets a newly-created character carry one item that is over the starting Maximum Availability. 
+The following example lets a newly-created character carry one item that is over the starting Maximum Availability.
 
 ```XML
 <bonus>
@@ -2129,7 +2132,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example prompts the user to select either the BOD or AGI Attribute, then adjusts its current and Maximum values by 1 and Augmented Maximum by 2. 
+The following example prompts the user to select either the BOD or AGI Attribute, then adjusts its current and Maximum values by 1 and Augmented Maximum by 2.
 
 ```XML
 <bonus>
@@ -2161,7 +2164,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example asks the user to select a Mentor Spirit then applies its bonuses. 
+The following example asks the user to select a Mentor Spirit then applies its bonuses.
 
 ```XML
 <bonus>
@@ -2187,7 +2190,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example asks the user to select a Paragon then applies its bonuses. 
+The following example asks the user to select a Paragon then applies its bonuses.
 
 ```XML
 <bonus>
@@ -2239,7 +2242,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example asks the user to select one of their pieces of Restricted equipment or enter their own text value. 
+The following example asks the user to select one of their pieces of Restricted equipment or enter their own text value.
 
 ```XML
 <bonus>
@@ -2265,7 +2268,7 @@ None.
 
 ##### Example
 
-The following example asks the character to select a side of the body. 
+The following example asks the character to select a side of the body.
 
 ```XML
 <bonus>
@@ -2301,7 +2304,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following example improves an Active Skill belonging to the Influence Skill Group of the user's choice by 1. 
+The following example improves an Active Skill belonging to the Influence Skill Group of the user's choice by 1.
 
 ```XML
 <bonus>
@@ -2309,9 +2312,9 @@ The following example improves an Active Skill belonging to the Influence Skill 
 <val>1</val>
 </selectskill>
 </bonus>
-``` 
+```
 
-The following example improves an Active Skill of the user's choice by 1. 
+The following example improves an Active Skill of the user's choice by 1.
 
 ```XML
 <bonus>
@@ -2341,7 +2344,7 @@ This item can only be used once per bonus element.
 
 ##### Example
 
-The following improves all of the Active Skills belonging to a Skill Group of the user's choice by 1. 
+The following improves all of the Active Skills belonging to a Skill Group of the user's choice by 1.
 
 ```XML
 <bonus>
@@ -2405,7 +2408,7 @@ The following example asks the user to select a Sprite.
 
 ### selecttext
 
-Prompts the user to enter a text value. The value entered is displayed next to the item that created the Improvement in parenthesis. This is used in cases where users need to select a custom identifier for spells and other objects. For example, the Detect [Object] Spell requires the user specify a physical object that the Spell will affect when they choose to learn it. The Spell would then appear as "Detect [Object] (My Choice)".
+Prompts the user to enter a text value. The value entered is displayed next to the item that created the Improvement in parenthesis. This is used in cases where users need to select a custom identifier for spells and other objects. For example, the Detect \[Object] Spell requires the user specify a physical object that the Spell will affect when they choose to learn it. The Spell would then appear as "Detect \[Object] (My Choice)".
 
 ##### Attributes
 
@@ -2500,6 +2503,7 @@ None.
 ##### Example
 
 The following example adjusts the value of all Physical Active Active Skills that are linked to a Physical Attribute by 1.
+
 ```XML
 <bonus>
 <skillarticulation>
@@ -2911,7 +2915,7 @@ The following example lets the character select either STR or BOD.
 <attribute>STR</attribute>
 </swapskillattribute>
 </bonus>
-``` 
+```
 
 The following example lets the character select any Physical Attribute.
 
@@ -3175,7 +3179,7 @@ None.
 
 ##### Example
 
-The following example adjusts the Damage a character does with Clubs by 1. 
+The following example adjusts the Damage a character does with Clubs by 1.
 
 ```XML
 <bonus>
@@ -3186,11 +3190,12 @@ The following example adjusts the Damage a character does with Clubs by 1.
 </bonus>
 ```
 
-
-
 ### Interactions
+
 #### Weapon accessory giving adept power
-##### custom_weapons
+
+##### custom\_weapons
+
 ```XML
     <accessory>
       <id>[id]</id>
@@ -3218,7 +3223,9 @@ The following example adjusts the Damage a character does with Clubs by 1.
       </gears>
     </accessory>
 ```
-##### custom_gear
+
+##### custom\_gear
+
 ```XML
     <gear>
       <id>[id]</id>

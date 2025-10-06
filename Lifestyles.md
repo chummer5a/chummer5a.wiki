@@ -1,4 +1,4 @@
-lifestyles.xml (and custom_lifestyles.xml, see [Custom Data Files]) contains all of the information on Lifestyles.
+lifestyles.xml (and custom\_lifestyles.xml, see \[Custom Data Files]) contains all of the information on Lifestyles.
 
 ## Structure
 
@@ -24,6 +24,7 @@ lifestyles.xml (and custom_lifestyles.xml, see [Custom Data Files]) contains all
   </qualities>
 </chummer>
 ```
+
 [categories](#categories) describe the different Categories of Lifestyle Quality.
 
 [lifestyle](#lifestyle) nodes describe individual Lifestyles.
@@ -65,11 +66,12 @@ lifestyles.xml (and custom_lifestyles.xml, see [Custom Data Files]) contains all
 
 **multiplier** (required): after rolling their starting Nuyen D6, the value is multiplied by this amount to determine their starting Nuyen.
 
-**source** (required): the code for the Sourcebook that this entry comes from. See [books-xml|books.xml].
+**source** (required): the code for the Sourcebook that this entry comes from. See \[books-xml|books.xml].
 
 **page** (required): the page number this item can be found on in the Sourcebook.
 
 ## comfort, entertainment, necessity, neighborhood, and security Nodes
+
 ```xml
 <comfort> or <entertainment> or <necessity> or <neighborhood> or <security>
   <name />
@@ -80,11 +82,12 @@ lifestyles.xml (and custom_lifestyles.xml, see [Custom Data Files]) contains all
 
 **name** (required): the name of the Advanced Lifestyle option.
 
-**minimum** (required): the base value of the Lifestyle option. 
+**minimum** (required): the base value of the Lifestyle option.
 
 **limit** (required): the total maximum value of the Lifestyle option.
 
 ## quality
+
 ```xml
 <quality>
   <id />
@@ -105,22 +108,22 @@ lifestyles.xml (and custom_lifestyles.xml, see [Custom Data Files]) contains all
 
 **name** (required): the name of the Advanced Lifestyle Quality.
 
-**category** (required): type Category of the Advanced Lifestyle Quality. 
+**category** (required): type Category of the Advanced Lifestyle Quality.
 
 **lp** (required): the number of Lifestyle Points the Quality costs.
 
-**allowed** (optional): the list of Lifestyle types this Quality can be added to without cost. This is a comma-separate list. 
+**allowed** (optional): the list of Lifestyle types this Quality can be added to without cost. This is a comma-separate list.
 
-**cost** (optional): the additional cost to take this Quality if the selected lifestyle is not in the Allowed list. 
+**cost** (optional): the additional cost to take this Quality if the selected lifestyle is not in the Allowed list.
 
 **bonus** (optional): connects to the Improvement Manager system to provide a bonus to the character directly.
 
-**required** (optional): connects to the Selection system to ensure that the character or lifestyle is allowed to take the quality. 
+**required** (optional): connects to the Selection system to ensure that the character or lifestyle is allowed to take the quality.
 
-**forbidden** (optional): connects to the Selection system to ensure that the character or lifestyle is allowed to take the quality. 
+**forbidden** (optional): connects to the Selection system to ensure that the character or lifestyle is allowed to take the quality.
 
-**multiplier** (optional): The quality affects the cost of the parent lifestyle by this amount. Expected to be a percentage. 
+**multiplier** (optional): The quality affects the cost of the parent lifestyle by this amount. Expected to be a percentage.
 
-**source** (required): the code for the Sourcebook that this entry comes from. See [books-xml|books.xml].
+**source** (required): the code for the Sourcebook that this entry comes from. See \[books-xml|books.xml].
 
 **page** (required): the page number this item can be found on in the Sourcebook.

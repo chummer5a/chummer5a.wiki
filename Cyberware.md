@@ -1,6 +1,6 @@
 # cyberware.xml
 
-cyberware.xml (and custom_cyberware.xml, see [Custom Data Files](Custom%20Data%20Files.ashx "Custom Data Files")) contains all of the information for Cyberware.
+cyberware.xml (and custom\_cyberware.xml, see [Custom Data Files](Custom%20Data%20Files.ashx "Custom Data Files")) contains all of the information for Cyberware.
 
 # Structure
 
@@ -30,7 +30,7 @@ cyberware.xml (and custom_cyberware.xml, see [Custom Data Files](Custom%20Data%2
 
 ## <a id="categories"></a>categories Node
 
-**category** (required): the name of the Cyberware Category. This list populates the Category list found in the Select Cyberware window. Categories are used to group Cyberware into groups such as _Headware_, _Eyeware_, and _Cyberlimb_.
+**category** (required): the name of the Cyberware Category. This list populates the Category list found in the Select Cyberware window. Categories are used to group Cyberware into groups such as *Headware*, *Eyeware*, and *Cyberlimb*.
 
 ## <a id="cyberware"></a>cyberware Node
 
@@ -40,7 +40,7 @@ cyberware.xml (and custom_cyberware.xml, see [Custom Data Files](Custom%20Data%2
 
 **category** (required): the Category that this piece of Cyberware belongs to. This must match one of the Categories defined in the [**categories** Node](#categories "categories Node").
 
-**limbslot** (optional): if this is a Cyberlimb, what type of "limb slot" does it use on the character. Acceptable values: _arm_, _head_, _leg_, _torso_.
+**limbslot** (optional): if this is a Cyberlimb, what type of "limb slot" does it use on the character. Acceptable values: *arm*, *head*, *leg*, *torso*.
 
 **rating** (optional): when present, Ratings for this piece of Cyberware are enabled. The maximum Rating is equal to the value specified here.
 
@@ -48,17 +48,17 @@ cyberware.xml (and custom_cyberware.xml, see [Custom Data Files](Custom%20Data%2
 
 **ess** (required): the Essence cost for this piece of Cyberware. May contain the `Rating` keyword if Ratings are enabled. May contain mathematical formula such as `Rating * 0.1`. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
 
-**capacity** (required): the Capacity used by this piece of Cyberware. Pieces that may be used as plugins (that is, those that can be placed inside of a larger part like a cyberlimb) must be enclosed in square brackets, identical to the style found in the Shadowrun 4 book. For example, [3]. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
+**capacity** (required): the Capacity used by this piece of Cyberware. Pieces that may be used as plugins (that is, those that can be placed inside of a larger part like a cyberlimb) must be enclosed in square brackets, identical to the style found in the Shadowrun 4 book. For example, \[3]. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
 
 **required** (optional): the Cyberware has certain requirements that the character must meet before it can be selected. See [**required** Node](#required "required Node") for more information.
 
-**avail** (required): the Availability for this piece of Cyberware. May contain the `Rating` keyword if Ratings are enabled. May contain mathematical formula such as `(Rating * 3)F`. avail can start with _+_ to indicate that it increases the base Cyberware's Availability instead. avail starting with _+_ can also include R or F to change its Availability. For example `+3R` would add 3 to the parent item's Availability and make it Restricted if it was not already. This will not downgrade an item from Forbidden to Restricted - this highest restriction is always kept. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
+**avail** (required): the Availability for this piece of Cyberware. May contain the `Rating` keyword if Ratings are enabled. May contain mathematical formula such as `(Rating * 3)F`. avail can start with *+* to indicate that it increases the base Cyberware's Availability instead. avail starting with *+* can also include R or F to change its Availability. For example `+3R` would add 3 to the parent item's Availability and make it Restricted if it was not already. This will not downgrade an item from Forbidden to Restricted - this highest restriction is always kept. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
 
 **addweapon** (optional): when this piece of Cyberware is added, Chummer looks for a Weapon in [weapons.xml](weapons-xml.ashx "weapons.xml") and adds it to the character. The value must match the name of a Weapon exactly. This is used to add Cyberweapons to a character.
 
 **cost** (required): the Cost for this piece of Cyberware. May contain the `Rating` keyword if Ratings are enabled. May contain mathematical formula such as `Rating * 3000`. May contain a variable value such as `Variable(20-100)` or `Variable(10000+)` to give the item a variable cost if it does not use Ratings. May used `FixedValues` if necessary. See [Using Fixed Values](#fixedvalues "Using Fixed Values") for more information.
 
-**allowgear** (optional): This is used to allow Gear to be attached to a piece of Cyberware. See [**allowgear** Node](#allowgear "allowgear Node") for more information. 
+**allowgear** (optional): This is used to allow Gear to be attached to a piece of Cyberware. See [**allowgear** Node](#allowgear "allowgear Node") for more information.
 
 **bonus** (optional): a bonus node that describes any bonuses this entry grants. Values may contain the `Rating` keyword if Ratings are enabled. See [Improvement Manager](Improvement-System.ashx "Improvement Manager") for more information.
 
@@ -70,40 +70,46 @@ cyberware.xml (and custom_cyberware.xml, see [Custom Data Files](Custom%20Data%2
 
 **page** (required): the page number this item can be found on in the Sourcebook.
 
-
 ## <a id="required"></a>required Node
+
     <required>
        <oneof />
     </required>
+
 **oneof** (required): all of the requirements listed in this node must be met in order for the Cyberware to be selected. See [**oneof** Node](#requiredspecific "oneof Node") for more information.
 
 ## <a id="requiredspecific"></a>oneof Nodes
+
     <oneof>
        <quality />
     </oneof>
 
 **quality** (optional): the name of a Quality that is required to select this Cyberware. This node may appear multiple times. See [Qualities](Qualities "qualities.xml") for more information.
 
-**cyberware** (optional): the name of another Cyberware that is required to select this Cyberware. This node may appear multiple times. 
+**cyberware** (optional): the name of another Cyberware that is required to select this Cyberware. This node may appear multiple times.
 
 **metatype** (optional): the name of a Metatype that is required to select this Cyberware. This node may appear multiple times. See [Metatypes](Metatypes "metatypes.xml") for more information.
 
 ## <a id="forbidden"></a>forbidden Node
+
     <forbidden>
        <oneof />
     </forbidden>
+
 **oneof** (required): None of the restrictions listed in this node must be met in order for the Cyberware to be selected. See [**oneof** Node](#forbiddenspecific "oneof Node") for more information.
 
 ## <a id="forbiddenspecific"></a>oneof Nodes
+
     <oneof>
        <quality />
     </oneof>
 
 **quality** (optional): the name of a Quality that cannot be present to select this Cyberware. This node may appear multiple times. See [Qualities](Qualities "qualities.xml") for more information.
 
-**cyberware** (optional): the name of another Cyberware that cannot be present to select this Cyberware. This node may appear multiple times. 
+**cyberware** (optional): the name of another Cyberware that cannot be present to select this Cyberware. This node may appear multiple times.
 
 **metatype** (optional): the name of a Metatype that cannot be present to select this Cyberware. This node may appear multiple times. See [Metatypes](Metatypes "metatypes.xml") for more information.
+
 ## <a id="subsystems"></a>subsystems Node
 
 **subsystem** (required): specifies an additional Category of Cyberware that may be included as a plugin for the current piece of Cyberware. This must match one of the Categories defined in the [**categories** Node](#categories "categories Node"). This may appear multiple times to allow multiple Categories of Cyberware to be added.

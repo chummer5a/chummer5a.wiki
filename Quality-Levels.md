@@ -84,6 +84,6 @@ This would grant level 2 of the SINner quality group, which corresponds to "SINn
 
 ## Related Files
 
-- **qualities.xml**: Contains the actual quality definitions
-- **bonuses.xsd**: Defines the `qualitylevel` bonus schema
-- **Life Module XML files**: Use `qualitylevel` bonuses to grant quality levels
+*   **qualities.xml**: Contains the actual quality definitions
+*   **bonuses.xsd**: Defines the `qualitylevel` bonus schema
+*   **Life Module XML files**: Use `qualitylevel` bonuses to grant quality levels

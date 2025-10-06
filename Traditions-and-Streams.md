@@ -1,6 +1,7 @@
-traditions.xml (and custom_traditions.xml, see [Custom Data Files](Custom Data Files))) contains all of the information on Magic Traditions. streams.xml (and custom_streams.xml) contains all of the information for Technomancer Streams. Despite the file name difference, the structure of the two files are identical.
+traditions.xml (and custom\_traditions.xml, see \[Custom Data Files]\(Custom Data Files))) contains all of the information on Magic Traditions. streams.xml (and custom\_streams.xml) contains all of the information for Technomancer Streams. Despite the file name difference, the structure of the two files are identical.
 
 ## Structure
+
     <chummer>
        <traditions>
           <tradition />
@@ -82,7 +83,7 @@ traditions.xml (and custom_traditions.xml, see [Custom Data Files](Custom Data F
 
 **wil** (required): the WIL value of the Spirit. If the value is based on the Force of the spirit, use formulas such as F+2.
 
-**ini** (required): the INI value of the Spirit. If the value is based on the Force of the spirit, use formulas such as (F*2)+4.
+**ini** (required): the INI value of the Spirit. If the value is based on the Force of the spirit, use formulas such as (F\*2)+4.
 
 **skills** (optional): the list of Active Skills, Skill Groups, and Knowledge Skills that the Spirit automatically has Ratings in. See [**skills** Node](#skills "skills Node") for more information.
 
@@ -97,25 +98,31 @@ traditions.xml (and custom_traditions.xml, see [Custom Data Files](Custom Data F
 **page** (required): the page number this item can be found on in the Sourcebook.
 
 ## <a id="skills"></a>skills Node
+
     <skills>
        <skill />
        <group />
        <knowledge />
     </skills>
-**skill** (optional): the name of an Active Skill that the Metatype will automatically have Ratings in. May contain the _rating_ attribute which sets the Rating for the Active Skill. May contain the _spec_ attribute which sets the Active Skill's Specialization. May contain the _select_ attribute to set an Exotic Active Skill's focus. May contain the _attr_ attribute to select the Active Skill's Attribute. If not present, this will default to Force. 
 
-**group** (optional): the name of a Skill Group that the Metatype will automatically have Ratings in. May contain the _rating_ attribute which sets the Rating for the Skill Group.
+**skill** (optional): the name of an Active Skill that the Metatype will automatically have Ratings in. May contain the *rating* attribute which sets the Rating for the Active Skill. May contain the *spec* attribute which sets the Active Skill's Specialization. May contain the *select* attribute to set an Exotic Active Skill's focus. May contain the *attr* attribute to select the Active Skill's Attribute. If not present, this will default to Force.
 
-**knowledge** (optional): the name of a Knowledge Skill that the Metatype will be given. May contain the _rating_ attribute which sets the Rating for the Knowledge Skill. May contain the _category_ attribute which sets the Category the Knowledge Skill, such as _Academic_ or _Professional_.
+**group** (optional): the name of a Skill Group that the Metatype will automatically have Ratings in. May contain the *rating* attribute which sets the Rating for the Skill Group.
+
+**knowledge** (optional): the name of a Knowledge Skill that the Metatype will be given. May contain the *rating* attribute which sets the Rating for the Knowledge Skill. May contain the *category* attribute which sets the Category the Knowledge Skill, such as *Academic* or *Professional*.
 
 ## <a id="powers"></a>powers and optionalpowers Nodes
+
     <powers> or <optionalpowers>
        <power />
     </powers> or </optionalpowers>
-**power** (required): the name of a Critter Power that the Metatype receives for free or may choose as an optional Critter Power. May contain the _select_ attribute which forces a particular value to be selected for the Critter Power. May contain the _rating_ attribute which sets a Rating for the Critter Powers. Optional Powers may also contain the _cost_ attribute which specifies the number of Power Points the Critter must spend to purchase the Critter Power which typically applies to Free Spirits.
+
+**power** (required): the name of a Critter Power that the Metatype receives for free or may choose as an optional Critter Power. May contain the *select* attribute which forces a particular value to be selected for the Critter Power. May contain the *rating* attribute which sets a Rating for the Critter Powers. Optional Powers may also contain the *cost* attribute which specifies the number of Power Points the Critter must spend to purchase the Critter Power which typically applies to Free Spirits.
 
 ## <a id="weaknesses"></a>weaknesses Node
+
     <weaknesses>
        <weakness />
     </weaknesses>
-**weakness** (required): the name of a Critter Weakness that the Spirit receives automatically. May contain the _select_ attribute which forces a particular value to be selected for the Critter Weakness. 
+
+**weakness** (required): the name of a Critter Weakness that the Spirit receives automatically. May contain the *select* attribute which forces a particular value to be selected for the Critter Weakness.
