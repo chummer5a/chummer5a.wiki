@@ -1964,6 +1964,63 @@ The following example increases the number of Build Points a character can spend
 </bonus>
 ```
 
+### qualitylevel
+
+Adds a quality level to the character for a specific quality group. When the character is finalized, the highest level quality from each group will be applied.
+
+##### Attributes
+
+**group** String. Required. The name of the quality group this level belongs to. Must match a quality group defined in qualitylevels.xml.
+
+##### Elements
+
+None. The innertext of the node should be the numeric level value.
+
+##### Limitations
+
+- Multiple quality levels from the same group will be resolved to the highest level only
+- The quality group must be defined in qualitylevels.xml
+- The level value must correspond to a valid level in the quality group
+
+##### Example
+
+The following example adds level 2 of the SINner quality group to a character.
+
+```xml
+<bonus>
+  <qualitylevel group="SINner">2</qualitylevel>
+</bonus>
+```
+
+This would grant the "SINner (Criminal)" quality if the qualitylevels.xml defines:
+```xml
+<qualitygroup>
+  <name>SINner</name>
+  <levels>
+    <level value="1">SINner (National)</level>
+    <level value="2">SINner (Criminal)</level>
+    <level value="3">SINner (Corporate Limited)</level>
+    <level value="4">SINner (Corporate)</level>
+  </levels>
+</qualitygroup>
+```
+
+##### Usage in Life Modules
+
+Quality levels are commonly used in Life Modules to grant different levels of the same quality type based on the character's background:
+
+```xml
+<!-- Life Module: Corporate SIN -->
+<bonus>
+  <qualitylevel group="SINner">4</qualitylevel>
+</bonus>
+
+<!-- Life Module: Criminal Background -->
+<bonus>
+  <qualitylevel group="SINner">2</qualitylevel>
+</bonus>
+```
+
 ### quickeningmetamagic
 
 Grants the character access to the Quickening Metamagic and allows them to spend Karma on Quickening Spells.
