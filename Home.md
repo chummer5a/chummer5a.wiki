@@ -48,4 +48,4 @@ If you're working on the codebase:
 
 *   [User Guide](../user-guide/) - End-user documentation
 *   [Developer Guide](../developer-guide/) - Technical documentation
-*   [Installation Guide](../user-guide/Installation.md) - Setup instructions
+*   [Installation Guide](../Installation.md) - Setup instructions
